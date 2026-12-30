@@ -21,8 +21,8 @@
                 <a class="btn small ghost" href="/api/export/json" id="exportJsonButton" title="Descargar un respaldo completo en JSON">Exportar JSON</a>
                 <a class="btn small ghost" href="/api/export/ods" id="exportOdsButton" title="Descargar las entidades editables en una hoja ODS">Exportar ODS</a>
                 <label class="btn small ghost import-button" title="Sustituir los datos actuales desde un respaldo JSON u ODS">
-                    Importar…
-                    <input id="importInput" type="file" accept=".json,.ods,application/json,application/vnd.oasis.opendocument.spreadsheet" hidden>
+                    <span>Importar…</span>
+                    <input id="importInput" class="import-input" type="file" accept=".json,.ods,application/json,application/vnd.oasis.opendocument.spreadsheet" aria-label="Importar datos desde JSON u ODS">
                 </label>
                 <div class="topbar-status" id="saveIndicator">Sin cambios</div>
             </div>
