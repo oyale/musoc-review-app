@@ -192,7 +192,10 @@ class ReviewHandler(BaseHTTPRequestHandler):
         return self.server.schema
 
     def send_json(self, status, payload, headers=None):
-        body = redact_secrets(json.dumps(payload, ensure_ascii=False)).encode("utf-8")
+        if isinstance(payload, dict) and "error" in payload:
+            payload = dict(payload)
+            payload["error"] = redact_secrets(payload["error"])
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))

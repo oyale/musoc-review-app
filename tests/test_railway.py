@@ -321,6 +321,21 @@ class BasicAuthHttpTests(ServerCase):
         status, _, _ = self.request("GET", "/api/data")
         self.assertEqual(status, 200)
 
+    def test_data_response_is_not_corrupted_by_auth_username_redaction(self):
+        self.server.basic_auth = ("musoc", "secret-password")
+        valid_auth = {"Authorization": basic_header("musoc", "secret-password")}
+        with mock.patch.dict(
+            os.environ,
+            {"BASIC_AUTH": "musoc:secret-password", "TMDB_READ_ACCESS_TOKEN": ""},
+            clear=False,
+        ):
+            status, _, body = self.request("GET", "/api/data", headers=valid_auth)
+        self.assertEqual(status, 200)
+        self.assertNotIn(b"[REDACTED]", body)
+        text = body.decode("utf-8")
+        self.assertIn("musocasturies.org", text)
+        self.assertIn("MUSOC", text)
+
 
 class TmdbTests(ServerCase):
     def setUp(self):

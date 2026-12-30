@@ -85,6 +85,15 @@ curl http://127.0.0.1:8765/api/health
 # {"ok": true, "storage": "sqlite", "dbPath": "/data/review.db"}
 ```
 
+La redacción de secretos se aplica a errores y diagnósticos, nunca a los datos
+de la API: un usuario o contraseña de `BASIC_AUTH` que coincida con texto real
+(por ejemplo, `musoc`) no debe sustituir ese texto en la interfaz. Si una
+versión anterior mostró `[REDACTED]` en campos como `imageUrl`, `pageUrl` o
+`synopsisSource`, actualiza la imagen. Si además se guardaron cambios desde la
+interfaz con esa versión, esos campos pueden haberse persistido ya con
+`[REDACTED]`; conviene revisar el respaldo JSON o la base y reimportar los
+valores originales.
+
 ## Importar y exportar
 
 Los controles están en la barra superior de la interfaz:
