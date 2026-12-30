@@ -1,0 +1,907 @@
+{
+  "schemaVersion": 1,
+  "sourceGeneratedAt": "2026-12-30T01:11:57Z",
+  "activities": [
+    {
+      "record": {
+        "id": "clausura",
+        "title": "Clausura",
+        "category": "Actividad MUSOC",
+        "description": "Proyección de Tender loving care , del prestigioso cineasta británico Mike Leigh, Concha de Oro en San Sebastián, que reivindica la amistad y los cuidados frente a las dificultades cotidianas. La actuación del Coru Antifascista Al Altu la Lleva pone el broche musical a quince años de cine comprometido con los derechos humanos.",
+        "personIds": [],
+        "pageUrl": "https://musocasturies.org/actividades/clausura/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/tender_loving_care-331374524-large.jpg",
+        "filmIds": [
+          "tender-loving-care"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/clausura/"
+      ],
+      "sourceCategory": "Actividad MUSOC",
+      "suggestedCategory": "Actividades MUSOC",
+      "sourceSchedule": {
+        "date": "2027-01-29",
+        "time": "19:30",
+        "label": "Viernes, 29 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "Teatro de la Laboral , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/tender_loving_care-331374524-large.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "de-cuerpos-derechos-y-resistencias",
+        "title": "De cuerpos, derechos y resistencias",
+        "category": "Diálogos visibles",
+        "description": "Una mirada crítica sobre los estigmas, los prejuicios y las violencias por las que son atravesadas las trabajadoras sexuales. Abrimos un espacio de diálogo para compartir experiencias, cuestionar miradas y reflexionar sobre los derechos, la dignidad y el reconocimiento de este colectivo.\n\nPresenta y modera\n\nColeutivu Milenta Muyeres.",
+        "personIds": [
+          "marta-garcia",
+          "maria-valvidares",
+          "sara-combarros",
+          "representante-de-otras-online"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/de-cuerpos-derechos-y-resistencias/",
+        "imageUrl": null,
+        "filmIds": [
+          "mala-reputacion"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/de-cuerpos-derechos-y-resistencias/"
+      ],
+      "sourceCategory": "Diálogos visibles",
+      "suggestedCategory": null,
+      "sourceSchedule": {
+        "date": "2027-01-18",
+        "time": "19:00",
+        "label": "Lunes, 18 de enero de 2027 - 19:00"
+      },
+      "sourceVenueLabel": "Escuela de comercio , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/MALAREPUTACION_01_00014.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/MARTA.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2024/12/Maria-Valvidares-768x768.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/SaraCombarros.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "inauguracion-3",
+        "title": "Inauguración",
+        "category": "Actividades MUSOC",
+        "description": "Proyección de Seis meses en el edificio rosa con azul, del mexicano Bruno Santamaría, una conmovedora historia sobre el despertar afectivo, la diversidad sexual y la importancia de los vínculos familiares frente al estigma.\n\nPresenta y modera Mariajo Baudot.",
+        "personIds": [
+          "mariajo-baudot"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/inauguracion-3/",
+        "imageUrl": null,
+        "filmIds": [
+          "seis-meses-en-el-edificio-rosa-con-azul"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/inauguracion-3/"
+      ],
+      "sourceCategory": "Actividad MUSOC",
+      "suggestedCategory": "Actividades MUSOC",
+      "sourceSchedule": {
+        "date": "2027-01-15",
+        "time": "19:30",
+        "label": "Viernes, 15 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "Casa de cultura , Cangues d'Onís",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/SEIS-MESES-POSTER.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2022/12/MARIAJO-BAUDOT-768x768.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "julia-de-paz-solvas",
+        "title": "Júlia de Paz Solvas",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de La buena hija, encuentro con Júlia de Paz Solvas.",
+        "personIds": [
+          "julia-de-paz-solvas"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/julia-de-paz-solvas/",
+        "imageUrl": null,
+        "filmIds": [
+          "la-buena-hija"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/julia-de-paz-solvas/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-27",
+        "time": "20:00",
+        "label": "Miércoles, 27 de enero de 2027 - 20:00"
+      },
+      "sourceVenueLabel": "Casa de cultura Teodoro Cuesta , Mieres",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2022/12/JULIA-DE-PAZ.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2022/12/JULIA-DE-PAZ-768x768.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "la-infancia-que-se-hizo-exilio",
+        "title": "La infancia que se hizo exilio",
+        "category": "Actividad MUSOC",
+        "description": "En septiembre de 1937, más de 1.200 niños y niñas asturianos zarparon del puerto de El Musel rumbo a la URSS, dejando atrás sus hogares y familias. Noventa años después, la Asociación Niños y Niñas de Rusia mantiene viva su memoria a través de testimonios y publicaciones como Gijón 1937. La evacuación de El Musel , que verá la luz este año.\n\nCon este acto y la proyección de Todo es cárcel , MUSOC se suma a este homenaje a una infancia arrebatada por la guerra, en un acto de reconocimiento y reparación.",
+        "personIds": [],
+        "pageUrl": "https://musocasturies.org/actividades/la-infancia-que-se-hizo-exilio/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/El-Kooperatzia-en-el-Tamesis.png",
+        "filmIds": [
+          "todo-es-carcel"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/la-infancia-que-se-hizo-exilio/"
+      ],
+      "sourceCategory": "Actividad MUSOC",
+      "suggestedCategory": "Actividades MUSOC",
+      "sourceSchedule": {
+        "date": "2027-01-16",
+        "time": "19:30",
+        "label": "Sábado, 16 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "CMI Gijón sur , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/El-Kooperatzia-en-el-Tamesis.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "luciana-espinoza-y-alfredo-andreu",
+        "title": "Luciana Espinoza y Alfredo Andreu",
+        "category": "Encuentro con el público",
+        "description": "Tras la sesión MUSOC en corto. Sesión II, encuentro con Luciana Espinoza y Alfredo Andreu.",
+        "personIds": [
+          "luciana-espinoza",
+          "alfredo-andreu"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/luciana-espinoza-y-alfredo-andreu/",
+        "imageUrl": null,
+        "filmIds": []
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "image-selection-needs-review"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/luciana-espinoza-y-alfredo-andreu/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-22",
+        "time": "18:30",
+        "label": "Viernes, 22 de enero de 2027 - 18:30"
+      },
+      "sourceVenueLabel": "Ateneo obrero , Villaviciosa",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/directora.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/directora.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/images-3.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "mar-lopez-zapata",
+        "title": "Mar López Zapata",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de Siemprevivas, encuentro con Mar López Zapata.",
+        "personIds": [
+          "mar-lopez-zapata"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/mar-lopez-zapata/",
+        "imageUrl": null,
+        "filmIds": [
+          "siemprevivas"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/mar-lopez-zapata/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-23",
+        "time": "19:30",
+        "label": "Sábado, 23 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "Casa municipal de cultura , Llanes",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/mar-lopez-zapata.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/mar-lopez-zapata.jpeg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "meritxell-colell",
+        "title": "Meritxell Colell",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de Lejos de los árboles, encuentro con Meritxell Colell.",
+        "personIds": [
+          "meritxell-colell"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/meritxell-colell/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/meritxell-colell.jpg",
+        "filmIds": [
+          "lejos-de-los-arboles"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/meritxell-colell/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-24",
+        "time": "20:00",
+        "label": "Domingo, 24 de enero de 2027 - 20:00"
+      },
+      "sourceVenueLabel": "Centro Niemeyer , Avilés",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/meritxell-colell.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/meritxell-colell.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "militar-con-amor-y-rabia-ecofeminismo-artivismo-accion-intima-y-colectiva",
+        "title": "Militar con amor y rabia: ecofeminismo, artivismo, acción íntima y colectiva",
+        "category": "Diálogos visibles",
+        "description": "En colaboración con Laboral Centro de Arte y Creación Industrial revivimos el movimiento feminista y político estadounidense de 1980, cuando, tras la elección de Ronald Reagan, miles de mujeres se reunieron frente al Pentágono para manifestar su rechazo a la política de rearme militar y proponer una alternativa de poder basada en el cuidado, la vulnerabilidad y la acción colectiva.\n\nParticipan María Alcaide y Olga Muñiz.",
+        "personIds": [
+          "maria-alcaide",
+          "olga-muniz"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/militar-con-amor-y-rabia-ecofeminismo-artivismo-accion-intima-y-colectiva/",
+        "imageUrl": null,
+        "filmIds": []
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "image-selection-needs-review"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/militar-con-amor-y-rabia-ecofeminismo-artivismo-accion-intima-y-colectiva/"
+      ],
+      "sourceCategory": "Diálogos visibles",
+      "suggestedCategory": null,
+      "sourceSchedule": {
+        "date": "2027-01-20",
+        "time": "19:00",
+        "label": "Miércoles, 20 de enero de 2027 - 19:00"
+      },
+      "sourceVenueLabel": "Plató de LABoral Centro de Arte , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/ce485d56032c1456c8c49033be804e15-with-love-and-rage-washington-documentaire-societe-programme-tv.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/maria-Alcaide.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "musoc-en-corto-sesion-i-2",
+        "title": "MUSOC en corto. Sesión I",
+        "category": "Cortometrajes Premio Chema Castiello",
+        "description": "VII Premio Chema Castiello\n\nEl premio Chema Castiello es un reconocimiento a la figura de este comprometido activista, parte fundamental de diversas entidades sociales donde desarrolló una intensa actividad en temas como la educación intercultural, las migraciones, el refugio, los medios alternativos y la memoria democrática. En base a esta trayectoria, el Grupo Eleuterio Quintanilla ha elegido tres cortometrajes finalistas de un total de diecinueve seleccionados. La proyección tendrá lugar en una sesión única en la que se dará a conocer la obra ganadora. El premio consiste en la entrega de un galardón y una dotación económica de 1.000 euros.\n\nEl jurado está formado por Mª Jesús Rodrigo Jaureguizar (Acción en Red Asturies), Jorge Dopacio Fernández (Radio Kras), Emilia Vázquez Menéndez (Ateneu Obreru de Xixón), Mª Jesús Llorente Puerta (Grupo Eleuterio Quintanilla) y Yolanda Eiroa Vallés (FICX).\n\nEncuentro con la dirección de la obra ganadora.\n\nKiboko (fuera de concurso)\n\nEspaña, 2026 / 23 min. / V.O. en español\n\nDirección: Noelia Fluxá, Julie-Estel Soard. Guion: Ángel G. Quiles.\n\nA través de la mirada de Ana, una cronista que investiga la historia del mítico bar Kiboko, descubrimos un poema cinematográfico sobre libertad y memoria, combinando escenas recreadas y testimonios reales.\n\nA sparrow’s song\n\nAlemania, 2025 / 10 min. / Animación sin diálogos\n\nDirección y guion: Tobias Eckerlin.\n\nInspirada en una historia real de la Segunda Guerra Mundial, una vigilante antiaérea rescata a un gorrión moribundo y descubre que canta cuando ella toca el piano. Juntos llevan su música a los refugios para consolar a la infancia y recuperar la esperanza durante los bombardeos.\n\nAwake\n\nEstados Unidos, 2026 / 5 min. / V.O. en español, inglés con subtítulos en español\n\nDirección y guion: Dan Fipphen y Elyse Kelly.\n\nBasado en los escritos que Mahmoud Khalil (activista argelino-palestino arrestado en 2025 por su vinculación con el movimiento de solidaridad con Gaza en la Universidad de Columbia) redactó durante una noche en vela en un centro de detención migratoria (ICE) en Luisiana. Reflexiones que abordan la separación de su familia y las frágiles promesas de democracia, justicia y dignidad humana.\n\nEsto está frío\n\nEspaña, 2025 / 23 min. / V.O. en español\n\nDirección y guion: Iván Fernández de Córdoba.\n\nEn Valencia, repartidores y clientes revelan la cara oculta de la comida a domicilio, cuestionando quién paga realmente el precio de nuestra inmediatez.",
+        "personIds": [],
+        "pageUrl": "https://musocasturies.org/actividades/musoc-en-corto-sesion-i-2/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2025/12/Premio_Chema_Castiello_web_pagina.png",
+        "filmIds": []
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-i-2/"
+      ],
+      "sourceCategory": "Cortometrajes Premio Chema Castiello",
+      "suggestedCategory": "MUSOC en corto",
+      "sourceSchedule": {
+        "date": "2027-01-19",
+        "time": "19:00",
+        "label": "Martes, 19 de enero de 2027 - 19:00"
+      },
+      "sourceVenueLabel": "Escuela de comercio , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2025/12/Premio_Chema_Castiello_web_pagina.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "musoc-en-corto-sesion-ii-2",
+        "title": "MUSOC en corto. Sesión II",
+        "category": "Cortometrajes",
+        "description": "Encuentro con Luciana Espinoza y Alfredo Andreu.",
+        "personIds": [],
+        "pageUrl": "https://musocasturies.org/actividades/musoc-en-corto-sesion-ii-2/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/csm_TMWYH_Still_2_f54f4eb0a5.png",
+        "filmIds": [
+          "no-hay-camino",
+          "tmwyh",
+          "visite-en-terre-irradiee",
+          "te-dejo-el-mar"
+        ]
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-ii-2/"
+      ],
+      "sourceCategory": "Cortometrajes",
+      "suggestedCategory": "MUSOC en corto",
+      "sourceSchedule": {
+        "date": "2027-01-22",
+        "time": "18:30",
+        "label": "Viernes, 22 de enero de 2027 - 18:30"
+      },
+      "sourceVenueLabel": "Ateneo obrero , Villaviciosa",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/csm_TMWYH_Still_2_f54f4eb0a5.png",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "musoc-en-corto-sesion-iii-2",
+        "title": "MUSOC en corto. Sesión III",
+        "category": "Cortometrajes",
+        "description": "Presentación del proyecto MUSOCeduca\n\nMUSOCeduca nace como un punto de encuentro entre el cine social, los derechos humanos y la comunidad educativa. Su objetivo es impulsar el pensamiento crítico y la justicia social en las aulas, facilitando que alumnado y profesorado exploren realidades diversas y desarrollen una mirada más comprometida con la realidad local y global. Más información en musoceduca.org .",
+        "personIds": [],
+        "pageUrl": "https://musocasturies.org/actividades/musoc-en-corto-sesion-iii-2/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/El-cuerpo-de-Cristo.jpg",
+        "filmIds": [
+          "where-is-samuel",
+          "cemento",
+          "porque-hoy-es-sabado",
+          "el-cuerpo-de-cristo"
+        ]
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-iii-2/"
+      ],
+      "sourceCategory": "Cortometrajes",
+      "suggestedCategory": "MUSOC en corto",
+      "sourceSchedule": {
+        "date": "2027-01-28",
+        "time": "20:00",
+        "label": "Jueves, 28 de enero de 2027 - 20:00"
+      },
+      "sourceVenueLabel": "Toma 3 , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/El-cuerpo-de-Cristo.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "musoc-en-corto-sesion-infantil",
+        "title": "MUSOC en corto. Sesión infantil",
+        "category": "Cortometrajes",
+        "description": "Sesión dinamizada por David Varela.",
+        "personIds": [
+          "david-varela"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/musoc-en-corto-sesion-infantil/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2025/12/David-Varela-Web-768x769.jpg",
+        "filmIds": [
+          "la-nina-con-los-ojos-ocupados",
+          "los-carpinchos",
+          "prout",
+          "into-the-forest"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-infantil/"
+      ],
+      "sourceCategory": "Cortometrajes",
+      "suggestedCategory": "MUSOC en corto",
+      "sourceSchedule": {
+        "date": "2027-01-24",
+        "time": "12:00",
+        "label": "Domingo, 24 de enero de 2027 - 12:00"
+      },
+      "sourceVenueLabel": "CPI Casino de Lieres , Pola Siero",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2025/01/20250126_Lieres_INFANTIL_25.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2025/12/David-Varela-Web-768x769.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "nadhira-mohamed",
+        "title": "Nadhira Mohamed",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de Sombra nómada, encuentro con Nadhira Mohamed.",
+        "personIds": [
+          "nadhira-mohamed"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/nadhira-mohamed/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/NADHIRA.jpg",
+        "filmIds": [
+          "sombra-nomada"
+        ]
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/nadhira-mohamed/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-28",
+        "time": "20:00",
+        "label": "Jueves, 28 de enero de 2027 - 20:00"
+      },
+      "sourceVenueLabel": "Teatro José León Delestal , La Felguera",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/NADHIRA.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "natalia-gonzalez",
+        "title": "Natalia González",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de Elles, encuentro con Natalia González.",
+        "personIds": [
+          "natalia-gonzalez"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/natalia-gonzalez/",
+        "imageUrl": null,
+        "filmIds": [
+          "elles"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/natalia-gonzalez/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-27",
+        "time": "19:30",
+        "label": "Miércoles, 27 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "CMI el Llano , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/natalia-gonzalez-martin.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/natalia-gonzalez-martin.jpeg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "pablo-casanueva-2",
+        "title": "Pablo Casanueva",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de Gaulana, encuentro con Pablo Casanueva.",
+        "personIds": [
+          "pablo-casanueva"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/pablo-casanueva-2/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2024/11/Pablo-Casanueva.jpg",
+        "filmIds": [
+          "gaulana"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/pablo-casanueva-2/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-22",
+        "time": "19:30",
+        "label": "Viernes, 22 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "Casa de cultura , Cangues d'Onís",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2024/11/Pablo-Casanueva.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2024/11/Pablo-Casanueva-768x768.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "relatos-contra-la-criminalizacion-de-la-protesta",
+        "title": "Relatos contra la criminalización de la protesta",
+        "category": "Pensamiento crítico",
+        "description": "Proyección del cortometraje A Riaño vivo\n\nEncuentro con las organizaciones Mar de Niebla, No Name Kitchen y Las 6 de la Suiza\n\nTras cuarenta años seguimos en un contexto en el que la desinformación, los discursos de odio y los ataques contra quienes defienden los derechos humanos van en aumento. Cada vez más organizaciones sociales ven cuestionada y criminalizada su labor. Este encuentro propone reflexionar sobre cómo se construyen estos relatos, quién se beneficia de ellos y qué consecuencias tienen para la democracia, la participación ciudadana y la solidaridad.\n\nIntervienen Omar Pinto Prieto, Rocío Álvarez Fernández, Bruno Álvarez y representantes de Sofitu a Las 6 de la Suiza. Presenta y modera Sonia Carbajal.",
+        "personIds": [
+          "omar-pinto-prieto",
+          "rocio-alvarez-fernandez",
+          "bruno-alvarez",
+          "representantes-de-sofitu-a-las-6-de-la-suiza",
+          "sonia-carbajal"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/3_FOTOGRAMA_INTRO_02-1.jpg",
+        "filmIds": [
+          "a-riano-vivo"
+        ]
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/"
+      ],
+      "sourceCategory": "Pensamiento crítico",
+      "suggestedCategory": null,
+      "sourceSchedule": {
+        "date": "2027-01-21",
+        "time": "20:00",
+        "label": "Jueves, 21 de enero de 2027 - 20:00"
+      },
+      "sourceVenueLabel": "El Café de Macondo , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/3_FOTOGRAMA_INTRO_02-1.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "sesion-i",
+        "title": "Sesión I",
+        "category": "La palabra filmada",
+        "description": "Tendemos puentes entre la literatura y el cine para explorar un mismo tema desde distintos ángulos. A través de una selección de libros y cortometrajes, proponemos un encuentro donde las historias, las palabras y las imágenes cobran todo el protagonismo.\n\nQue no se olvide es una novela gráfica de Marina Velasco que recopila los testimonios de Paquita, Arnau, Santiago, Manuel, Carmen y Olivia, seis personas mayores LGTBIQ+ desde el franquismo hasta hoy, con el objetivo de preservar su memoria histórica y visibilizar narrativas silenciadas. Cada relato transmite momentos íntimos, complicidad y ternura, y ofrece una visión de su pasado, presente y reflexión sobre el futuro.\n\nEl cortometraje Los andares (España, 28 min.), dirigido por Isa Luengo y Sofía Esteve, transcurre en los años 50. Un grupo de personas queer organizaba acampadas a las afueras de Barcelona, al tiempo que el franquismo aprobaba leyes que perseguían la disidencia sexual y de género. Esta historia recupera esta genealogía y su imaginario visual: una memoria histórica marcada por el afecto y el deseo como fuerza de vida y como resistencia a la represión política.\n\nModera Paula Huelga. Participa Marina Velasco.",
+        "personIds": [
+          "paula-huelga",
+          "marina-velasco"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/sesion-i/",
+        "imageUrl": null,
+        "filmIds": [
+          "los-andares"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sesion-i/"
+      ],
+      "sourceCategory": "La palabra filmada",
+      "suggestedCategory": null,
+      "sourceSchedule": {
+        "date": "2027-01-17",
+        "time": "12:00",
+        "label": "Domingo, 17 de enero de 2027 - 12:00"
+      },
+      "sourceVenueLabel": "La Llocura llibrería-café , Mieres",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/Marina-Velasco.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2025/12/Paula-Huerga-web-768x766.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/Marina-Velasco-768x768.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "sesion-ii",
+        "title": "Sesión II",
+        "category": "La palabra filmada",
+        "description": "El diálogo entre los mundos literario y cinematográfico nos permite explorar la diversidad de perspectivas sobre un mismo tema. En La Palabra filmada presentamos películas y libros que abordan y nos muestran una situación, una historia, con las palabras y las imágenes como protagonistas.\n\nProyección del Cortometraje Los carpinchos\n\nLos carpinchos (Francia, Uruguay, Chile, 2024 / 11 min.) La temporada de caza ha comenzado. Una madre carpincha huye con sus crías hasta un gallinero junto al arroyo. La convivencia entre gallinas y carpinchos se vuelve tensa, pero la curiosidad de un pollito y una cría de carpincho abrirá la puerta a una amistad inesperada que desafía las normas del corral. Este corto de animacion, dirigido por el escritor y cineasta Alfredo Soderguit, está basado en su cuento Los carpinchos.\n\nCuentacuentos Los intrusos\n\nLlegaron al bosque desde tierras muy lejanas cargados de ilusión y esperanza. Pero, al verlos, todos gritaron: ¡INTRUSOS! El cuento Los intrusos de Susanna Isern es una fábula sobre la migración entre continentes con dos finales que invitan a reflexionar y a ponerse en la piel de los demás.\n\nCuentacuentos a cargo Andrea Lobo para acercar a los y las más pequeñas a la importancia de aceptar al que llega, respetar las diferencias y aprender a convivir. Historias que nos hablan de migración, acogida, empatía y amistad.",
+        "personIds": [
+          "andrea-lobo"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/sesion-ii/",
+        "imageUrl": null,
+        "filmIds": [
+          "los-carpinchos"
+        ]
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "image-selection-needs-review"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sesion-ii/"
+      ],
+      "sourceCategory": "La palabra filmada",
+      "suggestedCategory": null,
+      "sourceSchedule": {
+        "date": "2027-01-24",
+        "time": "12:00",
+        "label": "Domingo, 24 de enero de 2027 - 12:00"
+      },
+      "sourceVenueLabel": "La Revoltosa , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/SUSANNA-ISERN.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2022/12/icono-lapalabrafilmada.svg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/carpinchos.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/intrusos.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/andrealobo.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso",
+        "title": "Sin miedo y sin etiquetas… porque no somos lo que nos pasó",
+        "category": "Diálogos visibles",
+        "description": "El origen de Salen las lobas, dirigido por Claudia Estrada, es el paso de su hermana Valeria por un centro de reeducación de menores. Reflexionamos sobre los desafíos que enfrentan los y las jóvenes que han pasado por el sistema de protección, los menores ex tutelados, las grietas del sistema, y los pasos necesarios para garantizar sus derechos y favorecer su inclusión social.\n\nParticipan Claudia Estrada, Ainhoa Mancha Garcia y Leyre Ordoñez Castaño. Presenta Claudia Lera.",
+        "personIds": [
+          "claudia-estrada-tarasco",
+          "ainhoa-mancha-garcia",
+          "leyre-ordonez-castano",
+          "claudia-lera"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso/",
+        "imageUrl": null,
+        "filmIds": [
+          "salen-las-lobas"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso/"
+      ],
+      "sourceCategory": "Diálogos visibles",
+      "suggestedCategory": null,
+      "sourceSchedule": {
+        "date": "2027-01-23",
+        "time": "19:30",
+        "label": "Sábado, 23 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "CMI Gijón sur , Xixón",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/salen-las-lobas-3.jpeg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/claudia-estrada-768x512.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "sofia-pontirolli",
+        "title": "Sofía Pontirolli",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de Quienes se quedan, encuentro con Sofía Pontirolli.",
+        "personIds": [
+          "sofia-pontirolli"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/sofia-pontirolli/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/SOFIA.jpeg",
+        "filmIds": [
+          "quienes-se-quedan"
+        ]
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sofia-pontirolli/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-16",
+        "time": "19:30",
+        "label": "Sábado, 16 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "Casa municipal de cultura , Llanes",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/SOFIA.jpeg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "voces-que-vencen-al-miedo",
+        "title": "Voces que vencen al miedo",
+        "category": "Actividad MUSOC",
+        "description": "Encuentro con Khadija Amin, entrevistada por Raquel G. Tampeste y Adela Omid. Un diálogo que permite contrastar la mirada del documental sobre el fundamentalismo talibán con las voces de las mujeres, víctimas de una sistemática vulneración de sus derechos, y su resistencia frente al silencio impuesto desde el periodismo y la experiencia del exilio.",
+        "personIds": [
+          "khadija-amin",
+          "raquel-g-tampeste",
+          "adela-omid"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/voces-que-vencen-al-miedo/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/Khadija-Amin-retrat.jpg",
+        "filmIds": []
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/voces-que-vencen-al-miedo/"
+      ],
+      "sourceCategory": "Actividad MUSOC",
+      "suggestedCategory": "Actividades MUSOC",
+      "sourceSchedule": {
+        "date": "2027-01-20",
+        "time": "20:00",
+        "label": "Miércoles, 20 de enero de 2027 - 20:00"
+      },
+      "sourceVenueLabel": "Casa de cultura Teodoro Cuesta , Mieres",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/Khadija-Amin-retrat.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "record": {
+        "id": "xisi-sofia-ye-chen",
+        "title": "Xisi Sofía Ye Chen",
+        "category": "Encuentro con el público",
+        "description": "Tras la proyección de La noche de la infancia, encuentro con Xisi Sofía Ye Chen.",
+        "personIds": [
+          "xisi-sofia-ye-chen"
+        ],
+        "pageUrl": "https://musocasturies.org/actividades/xisi-sofia-ye-chen/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/Xisi-Sofia-Ye-Chen.jpg",
+        "filmIds": [
+          "la-noche-de-la-infancia"
+        ]
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/xisi-sofia-ye-chen/"
+      ],
+      "sourceCategory": "Encuentro con el público",
+      "suggestedCategory": "Encuentros con el público",
+      "sourceSchedule": {
+        "date": "2027-01-26",
+        "time": "19:30",
+        "label": "Martes, 26 de enero de 2027 - 19:30"
+      },
+      "sourceVenueLabel": "Teatro Auditorio , Pola Siero",
+      "imageCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/Xisi-Sofia-Ye-Chen.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/Xisi-Sofia-Ye-Chen.jpg",
+          "alt": ""
+        }
+      ]
+    }
+  ]
+}

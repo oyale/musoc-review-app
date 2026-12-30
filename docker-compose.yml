@@ -1,0 +1,14 @@
+services:
+  review:
+    build: .
+    image: musoc-review:local
+    ports:
+      - "8765:8765"
+    environment:
+      TMDB_API_KEY: ${TMDB_API_KEY:-}
+    volumes:
+      - review-data:/data
+    restart: unless-stopped
+
+volumes:
+  review-data:

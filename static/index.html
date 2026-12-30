@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MUSOC 2027 · Revisión de datos</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <img class="brand-logo" src="/static/musoc-logo-web.svg" alt="MUSOC" width="140" height="36">
+                <div class="brand-copy">
+                    <strong>2027</strong>
+                    <span>Revisión de datos</span>
+                </div>
+            </div>
+            <div class="global-stats" id="globalStats" aria-live="polite"></div>
+            <div class="topbar-actions">
+                <a class="btn small ghost" href="/api/export/json" id="exportJsonButton" title="Descargar un respaldo completo en JSON">Exportar JSON</a>
+                <a class="btn small ghost" href="/api/export/ods" id="exportOdsButton" title="Descargar las entidades editables en una hoja ODS">Exportar ODS</a>
+                <label class="btn small ghost import-button" title="Sustituir los datos actuales desde un respaldo JSON u ODS">
+                    Importar…
+                    <input id="importInput" type="file" accept=".json,.ods,application/json,application/vnd.oasis.opendocument.spreadsheet" hidden>
+                </label>
+                <div class="topbar-status" id="saveIndicator">Sin cambios</div>
+            </div>
+        </header>
+
+        <main class="workspace">
+            <aside class="sidebar">
+                <nav class="entity-tabs" id="entityTabs" aria-label="Tipos de datos"></nav>
+                <button class="issues-tab" id="issuesTab" type="button" title="Ver todas las incidencias agrupadas">
+                    <span class="issues-tab-icon" aria-hidden="true">⚠</span>
+                    <span class="issues-tab-label">Incidencias</span>
+                    <span class="tab-count" id="issuesTotalCount">0</span>
+                </button>
+                <div class="search-box">
+                    <input id="searchInput" type="search" placeholder="Buscar título, ID, texto…" autocomplete="off">
+                    <kbd>/</kbd>
+                </div>
+                <div class="filter-row" id="statusFilters" role="group" aria-label="Filtrar por estado"></div>
+                <div class="list-meta" id="listMeta"></div>
+                <div class="record-list" id="recordList"></div>
+            </aside>
+
+            <section class="editor-pane" id="editorPane">
+                <div class="empty-state">
+                    <div class="empty-icon">↗</div>
+                    <h2>Selecciona un registro</h2>
+                    <p>Elige películas, actividades o sedes en la lista para revisar y editar sus datos.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script src="/static/app.js"></script>
+</body>
+</html>

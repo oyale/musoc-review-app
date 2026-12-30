@@ -1,0 +1,1697 @@
+{
+  "schemaVersion": 1,
+  "sourceGeneratedAt": "2026-12-29T23:51:05Z",
+  "films": [
+    {
+      "record": {
+        "id": "a-riano-vivo",
+        "title": "A Riaño vivo",
+        "originalTitle": null,
+        "directors": [
+          "Omar Pinto Prieto"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 16,
+        "sections": [],
+        "synopsis": "Omar Pinto Prieto se adentra en el cine de autor con el cortometraje documental A Riaño vivo, su obra más íntima y libre. El filme recupera la memoria de la lucha de las vecinas y vecinos de Riaño frente a la construcción del embalse que, en 1987, provocó la desaparición de un valle y nueve pueblos. A través de testimonios, materiales de archivo y una propuesta visual que combina imágenes históricas y collage, se reflexiona sobre la resistencia colectiva, el arraigo al territorio y la importancia de preservar la memoria de quienes se opusieron al desalojo y la destrucción de sus comunidades.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": null,
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": null,
+        "screeningVersion": null
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "tmdb-entry-missing",
+        "poster-missing",
+        "runtime-not-found-in-program-pdf"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/",
+        "https://majordocs.org/guest-list/544/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": [],
+      "verificationNote": "PDF p. 34 y ficha de actividad confirman proyección sin minutaje. Se conservan 16 min editoriales sin confirmar y la referencia externa de MajorDocs fuera de TMDB.",
+      "unconfirmedFields": [
+        "durationMinutes",
+        "year"
+      ]
+    },
+    {
+      "record": {
+        "id": "a-sparrows-song",
+        "title": "A sparrow’s song",
+        "originalTitle": null,
+        "directors": [
+          "Tobias Eckerlin"
+        ],
+        "countries": [
+          "Alemania"
+        ],
+        "year": 2025,
+        "durationMinutes": 10,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Inspirada en una historia real de la Segunda Guerra Mundial, una vigilante antiaérea rescata a un gorrión moribundo y descubre que canta cuando ella toca el piano. Juntos llevan su música a los refugios para consolar a la infancia y recuperar la esperanza durante los bombardeos.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1511625",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-i-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "awake",
+        "title": "Awake",
+        "originalTitle": null,
+        "directors": [
+          "Dan Fipphen",
+          "Elyse Kelly"
+        ],
+        "countries": [
+          "Estados Unidos"
+        ],
+        "year": 2026,
+        "durationMinutes": 5,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Basado en los escritos que Mahmoud Khalil (activista argelino-palestino arrestado en 2025 por su vinculación con el movimiento de solidaridad con Gaza en la Universidad de Columbia) redactó durante una noche en vela en un centro de detención migratoria (ICE) en Luisiana. Reflexiones que abordan la separación de su familia y las frágiles promesas de democracia, justicia y dignidad humana.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1769370-awake",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español, inglés con subtítulos en español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-i-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "cemento",
+        "title": "Cemento",
+        "originalTitle": null,
+        "directors": [
+          "Gustavo García Sierra"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 16,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Una pareja de jóvenes adolescentes se cuela en un edificio en construcción para pasar la tarde haciendo grafitis. Rodeados por los cimientos de hormigón y las paredes sin terminar, pronto dan rienda suelta a su imaginación y comienzan a dibujar líneas con sus esprays… Están construyendo la casa de sus sueños. Sueños que quizá nunca se hagan realidad.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": "https://www.themoviedb.org/t/p/w1280/tar3ip5Wrqs7rT4HvBk468PvdTk.jpg",
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1645179",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-iii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "citizen-osama",
+        "title": "Citizen Osama",
+        "originalTitle": null,
+        "directors": [
+          "Ahmad Hassouna"
+        ],
+        "countries": [
+          "Palestina"
+        ],
+        "year": 2026,
+        "durationMinutes": 68,
+        "sections": [
+          "Periferias"
+        ],
+        "synopsis": "En el norte de Gaza, bajo asedio, Osama Al-Ashi, un ex fotógrafo artístico convertido en documentalista de guerra, lucha por proteger a su esposa y a su bebé recién nacido mientras filma la destrucción, el hambre y el trauma cotidianos que lo rodean. Registra la destrucción, pero la búsqueda de agua, comida y leche es algo que no puede filmar desde fuera. Elegida como candidata palestina a los Óscar 2027 tras su programación en el Festival de Venecia.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/citizen-osama/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/osama-cartel.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/dp0nwsHxwO8",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1736511",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Palestino",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/citizen-osama/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/osama-cartel.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/dp0nwsHxwO8"
+      ]
+    },
+    {
+      "record": {
+        "id": "diario-de-una-camarera",
+        "title": "Diario de una camarera",
+        "originalTitle": null,
+        "directors": [
+          "Radu Jude"
+        ],
+        "countries": [
+          "Rumanía"
+        ],
+        "year": 2026,
+        "durationMinutes": 94,
+        "sections": [
+          "Otra estación"
+        ],
+        "synopsis": "Ambientada en el Burdeos actual, esta adaptación teatral nos sumerge en los ensayos de Gianina, una joven rumana que trabaja sin descanso para el matrimonio Donnadieu –interpretado con brillantez por Vincent Macaigne y Mélanie Thierry– mientras lucha por no perder el vínculo con su familia. Una propuesta tan divertida como provocadora y estimulante.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/diario-de-una-camarera/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/CARTEL2.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/3jUDVBhlZJM",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1472813",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Francés y Rumano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/diario-de-una-camarera/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/CARTEL2.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/3jUDVBhlZJM"
+      ]
+    },
+    {
+      "record": {
+        "id": "dua",
+        "title": "DUA",
+        "originalTitle": null,
+        "directors": [
+          "Blerta Basholli"
+        ],
+        "countries": [
+          "Kosovo"
+        ],
+        "year": 2026,
+        "durationMinutes": 99,
+        "sections": [
+          "Otra estación"
+        ],
+        "synopsis": "En la Pristina de finales de los 90, una adolescente de trece años ve cómo su mundo y su familia se desmoronan con el estallido de la guerra en Kosovo. Obligada a estudiar en escuelas clandestinas y rodeada por el miedo al exilio, encontrará un refugio en Maki, una joven desplazada. Juntas descubrirán la fuerza necesaria para sobrevivir al horror, madurar a la fuerza y alzar su propia voz en medio del caos. Seleccionada por Kosovo a mejor película internacional para los Óscar.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/dua/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-6.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/QDB0sdqEJLg",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1472825",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Albanés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/dua/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-6.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/QDB0sdqEJLg"
+      ]
+    },
+    {
+      "record": {
+        "id": "el-cuerpo-de-cristo",
+        "title": "El cuerpo de Cristo",
+        "originalTitle": null,
+        "directors": [
+          "Bea Lema"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2025,
+        "durationMinutes": 12,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Un demonio ronda la casa de Adela, acosándola y haciéndole daño. Esto la lleva a la consulta del psiquiatra, donde la medicación se presenta como el remedio absoluto a todos sus problemas. Pero ella necesita que alguien escuche lo que realmente le ocurre. El único lugar donde su realidad tiene cabida es en la religión y en los ritos populares, lo que la lleva a visitar a una curandera a la que le confiesa cómo y cuándo empezó todo.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1570967",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-iii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "elles",
+        "title": "Elles",
+        "originalTitle": null,
+        "directors": [
+          "Natalia González Martín"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 72,
+        "sections": [
+          "Tránsitos"
+        ],
+        "synopsis": "Lola comienza su transición de género sin tener ningún referente cercano. Busca un grupo de personas que la comprenda y la apoye. En una fiesta, conoce a Cris, quien le abre las puertas a un mundo trans y no binario único, donde el realismo crudo se mezcla con el activismo, la ternura y el amor. Premio del público Cine Disidente en QueerCineMad 2026.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/elles/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/elles-cartel.jpeg",
+        "trailerUrl": "https://www.youtube.com/embed/erN_-z1ycKg",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1801438",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/elles/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/elles-cartel.jpeg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/erN_-z1ycKg"
+      ]
+    },
+    {
+      "record": {
+        "id": "ensayos-para-una-revolucion",
+        "title": "Ensayos para una revolución",
+        "originalTitle": "تمرین‌هایی برای یک انقلاب",
+        "directors": [
+          "Pegah Ahangarani"
+        ],
+        "countries": [
+          "Reino Unido"
+        ],
+        "year": 2026,
+        "durationMinutes": 95,
+        "sections": [
+          "Periferias"
+        ],
+        "synopsis": "La cineasta iraní Pegah Ahangarani recorre cinco décadas de la historia de Irán a través de cinco relatos de resistencia. Un relato íntimo y político construido a partir de archivos personales, vídeos domésticos, protestas y periódicos que recorre más de cuarenta años de historia de Irán, entrelazando la memoria personal y el trauma colectivo, desde los primeros días de la Revolución de 1979 hasta la actualidad, creando un retrato de un país marcado por la represión política y el deseo continuo de cambio.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/ensayos-para-una-revolucion/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/ensayos-cartel.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=kSVJUYeyvnA",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1666864",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Farsi",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/ensayos-para-una-revolucion/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/ensayos-cartel.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "esto-esta-frio",
+        "title": "Esto está frío",
+        "originalTitle": null,
+        "directors": [
+          "Iván Fernández de Córdoba"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2025,
+        "durationMinutes": 23,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "En Valencia, repartidores y clientes revelan la cara oculta de la comida a domicilio, cuestionando quién paga realmente el precio de nuestra inmediatez.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1703910",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-i-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "gaulana",
+        "title": "Gaulana",
+        "originalTitle": null,
+        "directors": [
+          "Pablo Casanueva"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 61,
+        "sections": [
+          "Otra estación"
+        ],
+        "synopsis": "Casanueva reconstruye distintas historias de personas que han buscado refugio en la noche para atravesar la muga, la frontera entre España y Francia. Desde los presos republicanos fugados del fuerte de Ezkaba, quienes intentaron guiarse por las estrellas para llegar a Francia, hasta los portugueses que cruzaban clandestinamente la frontera a mediados del siglo pasado y los migrantes que hoy tratan de superar el río Bidasoa. Frente a un mundo que todo lo ilumina para vigilarlo, la oscuridad se convierte en trinchera y abrigo.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/gaulana/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/Gaulana-cartel.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/qdvpe7wKRd8",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1678188",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/gaulana/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/Gaulana-cartel.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/qdvpe7wKRd8"
+      ]
+    },
+    {
+      "record": {
+        "id": "i-plant-my-hand-in-the-garden",
+        "title": "I plant my hand in the garden",
+        "originalTitle": null,
+        "directors": [
+          "Hoda Taheri, Boris Hadžija"
+        ],
+        "countries": [
+          "Alemania"
+        ],
+        "year": 2026,
+        "durationMinutes": 83,
+        "sections": [
+          "Tránsitos"
+        ],
+        "synopsis": "En Berlín, Hoda, una refugiada iraní, y Boris, un hombre gay de origen serbio, deciden casarse y criar a su hijo juntos. Sin embargo, a medida que avanzan los preparativos, su vínculo se ve puesto a prueba por las trabas burocráticas, las presiones de sus respectivos entornos familiares y el peso de unas historias personales que ninguno de los dos logra dejar atrás. Cine en estado puro: valiente, honesto y profundamente humano.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/i-plant-my-hand-in-the-garden/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-3.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/k8vknJFaI2E",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1735952",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Persa, serbio, alemán e inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/i-plant-my-hand-in-the-garden/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-3.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/k8vknJFaI2E"
+      ]
+    },
+    {
+      "record": {
+        "id": "into-the-forest",
+        "title": "Into the forest",
+        "originalTitle": "Vers la forêt",
+        "directors": [
+          "Antonin Niclass",
+          "Cécile Vargaftig"
+        ],
+        "countries": [
+          "Suiza"
+        ],
+        "year": 2026,
+        "durationMinutes": 9,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "En un silencioso estudio de animación stop-motion, tres jóvenes monos cobran vida y unen fuerzas para construir su propia selva utilizando materiales cotidianos e imaginación.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1717093",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing",
+        "runtime-differs-from-program-pdf"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-infantil/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": [],
+      "verificationNote": "Se conserva la duración web revisada. 9 min en la ficha infantil frente a 109 en PDF p. 26."
+    },
+    {
+      "record": {
+        "id": "kabul-between-prayers",
+        "title": "Kabul between prayers",
+        "originalTitle": null,
+        "directors": [
+          "Aboozar Amini"
+        ],
+        "countries": [
+          "Bélgica",
+          "Países Bajos"
+        ],
+        "year": 2026,
+        "durationMinutes": 102,
+        "sections": [
+          "Periferias"
+        ],
+        "synopsis": "Una mirada rara e íntima sobre la vida de los jóvenes afganos bajo el régimen talibán. La película se centra en dos hermanos, Samim y Rafi. Samim es soldado talibán a tiempo parcial, esposo, agricultor y está fascinado por la idea del martirio. Rafi, su hermano menor, está en la frontera entre la inocencia infantil y una realidad marcada por intervenciones militares, inestabilidad política y radicalización.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/kabul-between-prayers/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-4.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/7c-XpHbe3AU",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1418829",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Darí, pastún y persa",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/kabul-between-prayers/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-4.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/7c-XpHbe3AU"
+      ]
+    },
+    {
+      "record": {
+        "id": "kiboko",
+        "title": "Kiboko",
+        "originalTitle": null,
+        "directors": [
+          "Noelia Fluxá",
+          "Julie-Estel Soard"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 23,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "A través de la mirada de Ana, una cronista que investiga la historia del mítico bar Kiboko, descubrimos un poema cinematográfico sobre libertad y memoria, combinando escenas recreadas y testimonios reales.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1812508",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-i-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "la-buena-hija",
+        "title": "La buena hija",
+        "originalTitle": null,
+        "directors": [
+          "Júlia de Paz Solvas"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2025,
+        "durationMinutes": 101,
+        "sections": [
+          "Hijas de Guy"
+        ],
+        "synopsis": "Tras la separación de sus padres, Carmela y su madre se mudan a casa de su abuela. Mientras trata de adaptarse a su nueva situación, Carmela anhela pasar más tiempo en casa de su padre, un artista plástico a quien admira e idolatra. La sombra de este llevará a las tres generaciones de mujeres a decidir el futuro que merecen. Una película madura, sutil y honesta que aborda la violencia machista y vicaria desde la mirada de una niña.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/la-buena-hija/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-8.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/81GJr4iu4Ww",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1563543",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español y catalán",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/la-buena-hija/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-8.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/81GJr4iu4Ww"
+      ]
+    },
+    {
+      "record": {
+        "id": "la-nina-con-los-ojos-ocupados",
+        "title": "La niña con los ojos ocupados",
+        "originalTitle": null,
+        "directors": [
+          "André Carrilho"
+        ],
+        "countries": [
+          "Portugal"
+        ],
+        "year": 2024,
+        "durationMinutes": 8,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Una fábula visual sobre el uso excesivo de las pantallas, donde una niña camina entre piratas, delfines y platillos volantes sin darse cuenta de nada, invitando a reflexionar sobre la desconexión digital de forma poética y sin sermones.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1295070-a-menina-com-os-olhos-ocupados",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-infantil/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "la-noche-de-la-infancia",
+        "title": "La noche de la infancia",
+        "originalTitle": null,
+        "directors": [
+          "Xisi Sofia Ye Chen"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 93,
+        "sections": [
+          "Otra estación"
+        ],
+        "synopsis": "Llegados a España desde China en los años noventa, A Wen y su hermana crecieron en Barcelona cautivados por el cine de gánsteres de Hong Kong. Con el paso de los años, aquella pasión compartida dio paso a vidas muy distintas: ella se convirtió en la directora de esta película, mientras que él, hoy empresario, terminó adentrándose en el mundo de las bandas criminales de su comunidad. Premio al mejor largometraje español y a la mejor dirección en FICX 2026.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/la-noche-de-la-infancia/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/la-noche-de-la-infancia-cartel-oficial.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/SFXgq_Ar6Ic",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1464311",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español y Chino",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/la-noche-de-la-infancia/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/la-noche-de-la-infancia-cartel-oficial.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/SFXgq_Ar6Ic"
+      ]
+    },
+    {
+      "record": {
+        "id": "lejos-de-los-arboles",
+        "title": "Lejos de los árboles",
+        "originalTitle": null,
+        "directors": [
+          "Meritxell Colell"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 120,
+        "sections": [
+          "Silencios rotos"
+        ],
+        "synopsis": "Adela, una artista sonora mexicana, viaja desde la selva hasta los Andes peruanos junto a Lucho, guía y traductor. Siguiendo el legado de su abuelo, republicano catalán exiliado en México, teje un mapa sonoro de lenguas en peligro de desaparición. Cuando irrumpe el miedo a la muerte, la realidad se fractura. La travesía de Adela se transforma en un viaje íntimo hacia la casa de su infancia. Lejos de los árboles es una historia llena de historias sobre la fragilidad de la existencia y la necesidad de recordar, escuchar y amar.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/lejos-de-los-arboles/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/CARTEL-2.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/DMgVrMfMTHY",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1025391",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "runtime-differs-from-program-pdf"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/lejos-de-los-arboles/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/CARTEL-2.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/DMgVrMfMTHY"
+      ],
+      "verificationNote": "Se conserva la duración web revisada. 120 min frente a 121 en PDF pp. 17 y 37."
+    },
+    {
+      "record": {
+        "id": "los-andares",
+        "title": "Los andares",
+        "originalTitle": null,
+        "directors": [
+          "Sofia Esteve, Isa Luengo"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 28,
+        "sections": [
+          "Tránsitos"
+        ],
+        "synopsis": "Transcurre en los años 50. Un grupo de personas queer organizaba acampadas a las afueras de Barcelona, al tiempo que el franquismo aprobaba leyes que perseguían la disidencia sexual y de género. Esta historia recupera esta genealogía y su imaginario visual: una memoria histórica marcada por el afecto y el deseo como fuerza de vida y como resistencia a la represión política.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/los-andares/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/Cartel-1.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/aMAiBaBFgOE",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1725429",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Catalan",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/los-andares/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/Cartel-1.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/aMAiBaBFgOE"
+      ]
+    },
+    {
+      "record": {
+        "id": "los-carpinchos",
+        "title": "Los carpinchos",
+        "originalTitle": null,
+        "directors": [
+          "Alfredo Soderguit"
+        ],
+        "countries": [
+          "Uruguay"
+        ],
+        "year": 2024,
+        "durationMinutes": 11,
+        "sections": [
+          "Otra estación"
+        ],
+        "synopsis": "Durante la temporada de caza, una madre carpincha y sus crías buscan refugio en un gallinero junto a un arroyo. Allí chocan con las desconfianzas de las gallinas y la vigilancia de un gallo, pero la curiosidad de un pollito y un carpincho pequeño da paso a una amistad inesperada frente a la amenaza humana.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/los-carpinchos/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/carpinchos.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/QDc-ri6PBU0",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1325669",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/los-carpinchos/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/QDc-ri6PBU0"
+      ]
+    },
+    {
+      "record": {
+        "id": "mala-reputacion",
+        "title": "Mala reputación",
+        "originalTitle": null,
+        "directors": [
+          "Marta García, Sol Infante Zamudio"
+        ],
+        "countries": [
+          "Uruguay"
+        ],
+        "year": 2024,
+        "durationMinutes": 78,
+        "sections": [
+          "Periferias"
+        ],
+        "synopsis": "Con 45 años y una vida itinerante, la trabajadora sexual y activista de derechos humanos Karina quiere reinventarse laboralmente y organizar a otras mujeres del sector a través del movimiento OTRAS, un doble camino complejo frente al peso del estigma. La cámara acompaña de cerca este recorrido vital, un retrato sobre la salud y la seguridad en el trabajo reconocido en el Festival Job Film Days de Turín.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/mala-reputacion/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/POSTER-1.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/ZC6wgfKY86c",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1299819",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/mala-reputacion/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/POSTER-1.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/ZC6wgfKY86c"
+      ]
+    },
+    {
+      "record": {
+        "id": "marie-madeleine",
+        "title": "Marie Madeleine",
+        "originalTitle": null,
+        "directors": [
+          "Gessica Geneus"
+        ],
+        "countries": [
+          "Haití"
+        ],
+        "year": 2026,
+        "durationMinutes": 104,
+        "sections": [
+          "Creadoras mirando al sur"
+        ],
+        "synopsis": "En la costera Jacmel, Haití, la trabajadora sexual Marie Madeleine vive sin ataduras frente a las reglas religiosas de su entorno. Al cruzarse con Joseph, un joven evangelista, surge una relación improbable: mientras la fe de él se resquebraja, ella lo acerca a un espacio de deseo y libertad donde todo parece posible.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/marie-madeleine/",
+        "imageUrl": "https://www.themoviedb.org/t/p/w1280/sKSXH5DuxhKUtKCkQ4HBJOl8xYs.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/2B3RL_xDrT8",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1660660",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Criollo Haitiano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/marie-madeleine/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/2B3RL_xDrT8"
+      ]
+    },
+    {
+      "record": {
+        "id": "no-hay-camino",
+        "title": "No hay camino",
+        "originalTitle": null,
+        "directors": [
+          "Luciana Espinoza Hoempler"
+        ],
+        "countries": [
+          "Perú"
+        ],
+        "year": 2026,
+        "durationMinutes": 18,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "El Tapón del Darién es una selva entre Panamá y Colombia que une Sudamérica con Centroamérica. Para muchos migrantes, es el espacio en el que se inicia la ruta hacia Estados Unidos, tal como recogen los videos grabados en primera persona por quienes realizan este trayecto.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1770030",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-ii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "porque-hoy-es-sabado",
+        "title": "Porque hoy es sábado",
+        "originalTitle": null,
+        "directors": [
+          "Alice Eça Guimarães"
+        ],
+        "countries": [
+          "Portugal",
+          "España",
+          "Francia"
+        ],
+        "year": 2025,
+        "durationMinutes": 12,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Es sábado, día de descanso. Una mujer se levanta pronto porque quiere hacerse un regalo: tiempo. Pero cada vez que tiene un momento de inspiración es interrumpida por situaciones domésticas que exigen su atención: las niñas, la ropa, la comida. La carga mental de estas tareas acaba siendo insoportable y llega un momento en el que rompe con todo. Galardonado en varios festivales internacionales de cine, entre los que destaca el prestigioso Festival de Annecy.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1516110",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-iii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "prosecution",
+        "title": "Prosecution",
+        "originalTitle": null,
+        "directors": [
+          "Faraz Shariat"
+        ],
+        "countries": [
+          "Alemania"
+        ],
+        "year": 2026,
+        "durationMinutes": 113,
+        "sections": [
+          "Periferias"
+        ],
+        "synopsis": "Ganadora del Premio del Público de la sección Panorama en la Berlinale, el segundo largometraje de Faraz Shariat, sigue a una joven fiscal que, tras sufrir un ataque racista en la calle, desobedece a sus superiores para investigar su propio caso. Lo que arranca como un drama judicial se transforma en un thriller político que expone las fallas del sistema legal alemán ante la violencia ultraderechista. Una de las grandes sensaciones de la 71ª Seminci.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/prosecution/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/POSTER-scaled.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/eYwAs-MnAKQ",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1599784",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Alemán",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/prosecution/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/POSTER-scaled.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/eYwAs-MnAKQ"
+      ]
+    },
+    {
+      "record": {
+        "id": "prout",
+        "title": "Prout",
+        "originalTitle": null,
+        "directors": [
+          "Marc-Henri Wajnberg"
+        ],
+        "countries": [
+          "Bélgica"
+        ],
+        "year": 2025,
+        "durationMinutes": 9,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "En un planeta utilizado como basurero espacial de la Tierra, dos diminutos rescatistas se embarcan en una contrarreloj para salvar a un amigo atrapado bajo una lluvia de chatarra.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1506237",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-infantil/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "quienes-se-quedan",
+        "title": "Quienes se quedan",
+        "originalTitle": null,
+        "directors": [
+          "Sofia Pontiroli"
+        ],
+        "countries": [
+          "México"
+        ],
+        "year": 2025,
+        "durationMinutes": 45,
+        "sections": [
+          "Creadoras mirando al sur"
+        ],
+        "synopsis": "Retrato del duelo, la memoria colectiva y la lucha por la justicia de las familias de víctimas de feminicidio en México. A través de testimonios como el de Sofía Salgado en memoria de su hija Zoe, se expone el desgaste emocional y burocrático de sostener procesos judiciales en medio de la ausencia.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/quienes-se-quedan/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/POSTER-QSQ.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/KyBCKkga-TI",
+        "tmdbUrl": null,
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/quienes-se-quedan/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/POSTER-QSQ.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/KyBCKkga-TI"
+      ]
+    },
+    {
+      "record": {
+        "id": "salen-las-lobas",
+        "title": "Salen las lobas",
+        "originalTitle": null,
+        "directors": [
+          "Claudia Estrada Tarascó"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 85,
+        "sections": [
+          "Hijas de Guy"
+        ],
+        "synopsis": "Luna, una adolescente de quince años, es enviada a un centro de internamiento juvenil tras ser acusada por su padre de malos tratos. Allí conoce a Yanira, Rocío y Melissa, tres internas con las que formará una amistad que cambiará su manera de enfrentarse al mundo. Cuando descubren su talento para la música, las cuatro se embarcan en el sueño de triunfar en un concurso de trap en Barcelona. Juntas, se convertirán en “Las Lobas” y encontrarán una vía de escape y una nueva familia dentro de un sistema que intenta someterlas.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/salen-las-lobas/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/salen-las-lobas-cartel.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/xCuPLHKrWTk",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1430010",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/salen-las-lobas/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/salen-las-lobas-cartel.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/xCuPLHKrWTk"
+      ]
+    },
+    {
+      "record": {
+        "id": "seis-meses-en-el-edificio-rosa-con-azul",
+        "title": "Seis meses en el edificio rosa con azul",
+        "originalTitle": null,
+        "directors": [
+          "Bruno Santamaría"
+        ],
+        "countries": [
+          "México-Brasil-Dinamarca"
+        ],
+        "year": 2026,
+        "durationMinutes": 105,
+        "sections": [
+          "Tránsitos"
+        ],
+        "synopsis": "Ciudad de México, principios de los noventa. El día de su undécimo cumpleaños, Bruno descubre el amor por su mejor amigo Vladimir justo cuando el diagnóstico de VIH de su padre transforma su hogar. Refugiados en el baile y la salsa para espantar el dolor, los recuerdos de aquella etapa son reconstruidos por Bruno frente a la cámara treinta años después. Una auténtica joya del cine contemporáneo ganadora del Ojo a Mejor Largometraje Mexicano y el Premio del Público en el Festival de Morelia, además del Premio Sebastiane Latino en San Sebastián.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/seis-meses-en-el-edificio-rosa-con-azul/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/SEIS-MESES-POSTER.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/RZ2sGLY4cMU",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1025407",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/seis-meses-en-el-edificio-rosa-con-azul/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/SEIS-MESES-POSTER.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/RZ2sGLY4cMU"
+      ]
+    },
+    {
+      "record": {
+        "id": "siemprevivas",
+        "title": "Siemprevivas",
+        "originalTitle": null,
+        "directors": [
+          "Mar López Zapata"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 75,
+        "sections": [
+          "Hijas de Guy"
+        ],
+        "synopsis": "La película sigue a Laura Vilar Masdéu, una mujer trans de 65 años que abandonó el cabaret y el trabajo sexual en el momento de mayor éxito para cuidar de su madre. Dos décadas después, decide regresar, acompañada por sus amigas de la calle Robadors, en el barrio del Raval de Barcelona. Más allá de la historia personal de Laura, el documental retrata una comunidad de mujeres trans y migrantes vinculadas al trabajo sexual, poniendo el foco en aspectos que raramente aparecen en la representación mediática: la amistad, los cuidados mutuos, la solidaridad cotidiana y las redes de apoyo que han construido durante años.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/siemprevivas/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/siemprevivas-cartel.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/mu8ymBiAcGg",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1655725",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/siemprevivas/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/11/siemprevivas-cartel.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/mu8ymBiAcGg"
+      ]
+    },
+    {
+      "record": {
+        "id": "sombra-nomada",
+        "title": "Sombra nómada",
+        "originalTitle": null,
+        "directors": [
+          "Eimi Imanishi"
+        ],
+        "countries": [
+          "Estados Unidos",
+          "España",
+          "Francia",
+          "Sáhara Occidental"
+        ],
+        "year": 2025,
+        "durationMinutes": 82,
+        "sections": [
+          "Creadoras mirando al sur"
+        ],
+        "synopsis": "Tras diez años en España, la rebelde Mariam es deportada al Sáhara Occidental, cargando con la frustración del fracaso y el duelo por su libertad perdida. Incapaz de encajar en las estrictas normas familiares de su tierra natal, encuentra una vía de escape al reavivar su relación con un antiguo amor y adentrarse en una red de tráfico de hachís, un mundo marginal donde por fin siente que recupera el control de su vida. Un retrato honesto y valiente sobre el desarraigo saharaui.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/sombra-nomada/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/POSTER_Nomad-Shadow_DEF-711x1024-1.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/ShKIYu4Ur40",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1235286",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español y árabe",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/sombra-nomada/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/POSTER_Nomad-Shadow_DEF-711x1024-1.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/ShKIYu4Ur40"
+      ]
+    },
+    {
+      "record": {
+        "id": "tangles",
+        "title": "Tangles",
+        "originalTitle": null,
+        "directors": [
+          "Leah Nelson"
+        ],
+        "countries": [
+          "Canadá"
+        ],
+        "year": 2026,
+        "durationMinutes": 101,
+        "sections": [
+          "Tránsitos"
+        ],
+        "synopsis": "Cuando a su madre la diagnostican alzhéimer precoz a los 55 años, Sarah Leavitt vuelve a su pueblo natal en Canadá para acompañarla en el proceso y lidiar con su excéntrica familia. Una obra maestra de la animación que equilibra con brillantez el humor y el desgarro emocional, convirtiendo una historia sobre el alzhéimer en un retrato profundamente humano e inolvidable.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/tangles/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/Tangles-2026-scaledCARTEL.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/s1zuEvMUw50",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1316999",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/tangles/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/Tangles-2026-scaledCARTEL.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/s1zuEvMUw50"
+      ]
+    },
+    {
+      "record": {
+        "id": "te-dejo-el-mar",
+        "title": "Te dejo el mar",
+        "originalTitle": null,
+        "directors": [
+          "Alfredo Andreu Ríos"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2025,
+        "durationMinutes": 15,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Cortometraje inspirado en la carta de Estrella López publicada en El País en junio de 2022, dos días después de su fallecimiento. Estrella se acogió a la ley de eutanasia que acababa de entrar en vigor, pero tuvo que padecer un largo proceso burocrático que solamente añadió “más sufrimiento al sufrimiento”. No era una carta sobre la muerte, sino sobre la vida, que nos transmite que una de las tareas más vitales es aprender a morir con dignidad.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1782349",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-ii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "tender-loving-care",
+        "title": "Tender loving care",
+        "originalTitle": null,
+        "directors": [
+          "Mike Leigh"
+        ],
+        "countries": [
+          "Reino Unido"
+        ],
+        "year": 2026,
+        "durationMinutes": 107,
+        "sections": [
+          "Periferias"
+        ],
+        "synopsis": "Tras una ruptura sentimental, Amy, trabajadora de los servicios de protección infantil, vuelve a compartir casa con Rosie, su mejor amiga desde hace años, que también trabaja en el ámbito de los servicios sociales. Mientras ambas se enfrentan a las dificultades y al desgaste emocional de sus trabajos, Amy intenta recomponer su vida personal y acompañar a sus padres, que atraviesan una situación complicada. A través de las experiencias cotidianas de sus protagonistas, Mike Leigh construye un retrato de la amistad, los vínculos familiares y la importancia de cuidar y dejarse cuidar. Una joya cinematográfica que se alzó con la Concha de Oro a mejor película, mejor interpretación (Kate O’Flynn) y premio del Jurado al mejor guion en el Festival de Cine de San Sebastián 2026.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/tender-loving-care/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/CARTEL-7.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/2Ly1DIXmyuM",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1370191",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/tender-loving-care/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/CARTEL-7.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/2Ly1DIXmyuM"
+      ]
+    },
+    {
+      "record": {
+        "id": "tmwyh",
+        "title": "TMWYH",
+        "originalTitle": null,
+        "directors": [
+          "Helen Esther Aschauer"
+        ],
+        "countries": [
+          "Austria"
+        ],
+        "year": 2026,
+        "durationMinutes": 17,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "En una noche tranquila, Alma se dirige a casa. El sencillo paseo se convierte poco a poco en un retrato íntimo de los instintos, la paranoia y los rituales de protección que las mujeres aprenden a llevar a cabo en los espacios públicos.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1648431",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Alemán con subtítulos en español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-ii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "todo-es-carcel",
+        "title": "Todo es cárcel",
+        "originalTitle": null,
+        "directors": [
+          "Eloy Enciso"
+        ],
+        "countries": [
+          "España"
+        ],
+        "year": 2026,
+        "durationMinutes": 109,
+        "sections": [
+          "Silencios rotos"
+        ],
+        "synopsis": "Mientras busca localizaciones para un proyecto fotográfico sobre los campos de concentración franquistas, una artista regresa a Galicia tras la muerte de un familiar. Allí se cruza con las cartas de Carmen y Ángel, dos amantes separados tras la Guerra de España cuya correspondencia revela la memoria silenciada de la represión en nuestro país. Gran Premio de la competición internacional de FIDMarseille.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/todo-es-carcel/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/HV8_2JXXEAABgFK.webp",
+        "trailerUrl": "https://www.youtube.com/embed/6U_eMPyo-zQ",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1708581",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/todo-es-carcel/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/6U_eMPyo-zQ"
+      ]
+    },
+    {
+      "record": {
+        "id": "visite-en-terre-irradiee",
+        "title": "Visite en terre irradiée",
+        "originalTitle": null,
+        "directors": [
+          "Anne-Sophie Girault"
+        ],
+        "countries": [
+          "Francia"
+        ],
+        "year": 2026,
+        "durationMinutes": 19,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Animación que se mueve entre la comedia negra y el drama distópico en la que Sophie guía a un grupo de turistas por la zona de exclusión que rodea la central nuclear de Golfech, en el sur de Francia. Años después de la catástrofe, equipa a los visitantes con trajes protectores y los conduce en “giroscopios” sobre terrenos aún irradiados, donde los equipos de descontaminación siguen trabajando.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": "https://www.themoviedb.org/movie/1661911",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Francés con subtítulos en español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-ii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "where-is-samuel",
+        "title": "Where is Samuel?",
+        "originalTitle": null,
+        "directors": [
+          "Jared Katsiane"
+        ],
+        "countries": [
+          "Colombia",
+          "Estados Unidos"
+        ],
+        "year": 2025,
+        "durationMinutes": 5,
+        "sections": [
+          "MUSOC en corto"
+        ],
+        "synopsis": "Samuel y su abuela intercambian mensajes sobre su nueva vida en Estados Unidos.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "",
+        "imageUrl": null,
+        "trailerUrl": null,
+        "tmdbUrl": null,
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Inglés y español subtitulado en español",
+        "screeningVersion": "V.O."
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "tmdb-entry-missing",
+        "poster-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-iii-2/"
+      ],
+      "posterCandidates": [],
+      "videoCandidates": []
+    },
+    {
+      "record": {
+        "id": "with-love-and-rage",
+        "title": "With love and rage",
+        "originalTitle": null,
+        "directors": [
+          "Bojina Panayotova"
+        ],
+        "countries": [
+          "Francia"
+        ],
+        "year": 2026,
+        "durationMinutes": 43,
+        "sections": [
+          "Hijas de Guy"
+        ],
+        "synopsis": "En 1980 miles de mujeres rodearon el Pentágono. Entre lágrimas, cantos, tejidos y creación colectiva, reinventaron la protesta y activaron una nueva forma de poder. A través de un tejido de archivos, testimonios y canciones, el filme da forma a una voz colectiva sin perder de vista las historias íntimas que la sostienen.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/with-love-and-rage/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-5.jpg",
+        "trailerUrl": "https://www.youtube.com/embed/sVpAOv59_6s",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1633364",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/with-love-and-rage/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/cartel-5.jpg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/sVpAOv59_6s"
+      ]
+    },
+    {
+      "record": {
+        "id": "wolobougou",
+        "title": "Wolobougou",
+        "originalTitle": null,
+        "directors": [
+          "Camille Varenne"
+        ],
+        "countries": [
+          "Burkina Faso"
+        ],
+        "year": 2025,
+        "durationMinutes": 66,
+        "sections": [
+          "Creadoras mirando al sur"
+        ],
+        "synopsis": "Wolobougou significa «el lugar del nacimiento benévolo» en bambara. Es el nombre de la pequeña clínica de maternidad en la sabana fundada por la matrona Honorine Soma en Burkina Faso. Honorine busca revolucionar el papel de las mujeres en la sociedad burkinesa dándoles acceso a la atención sanitaria en las zonas rurales. En una zona con escasos recursos médicos, cada acción cuenta.",
+        "synopsisSource": "musoc-web",
+        "pageUrl": "https://musocasturies.org/peliculas/wolobougou/",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/wolo-cartel.jpeg",
+        "trailerUrl": "https://www.youtube.com/embed/_EPMgQGdQos",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1588140",
+        "originalLanguage": null,
+        "originalLanguageSource": null,
+        "screeningLanguage": "Francés y Bambara",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/peliculas/wolobougou/"
+      ],
+      "posterCandidates": [
+        {
+          "url": "https://musocasturies.org/wp-content/uploads/2026/12/wolo-cartel.jpeg",
+          "alt": ""
+        }
+      ],
+      "videoCandidates": [
+        "https://www.youtube.com/embed/_EPMgQGdQos"
+      ]
+    }
+  ]
+}

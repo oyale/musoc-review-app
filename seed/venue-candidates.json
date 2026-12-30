@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "sourceGeneratedAt": "2026-12-29T23:51:05Z",
+  "venues": [
+    {
+      "record": {
+        "id": "ateneo-obrero-de-villaviciosa",
+        "name": "Ateneo Obrero (Villaviciosa)",
+        "locality": "Villaviciosa",
+        "pageUrl": "https://musocasturies.org/sedes/ateneo-obrero-de-villaviciosa/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/ateneo-obrero-de-villaviciosa/"
+      ],
+      "sourceName": "Ateneo obrero",
+      "sourceAddress": "C. Magdalena, 1. 33300, Villaviciosa",
+      "sourceLocality": "Villaviciosa",
+      "verifiedAddress": "Villaviciosa",
+      "municipality": "Villaviciosa",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "casa-de-cultura-de-cangues-donis",
+        "name": "Casa de cultura",
+        "locality": "Cangues d'Onís",
+        "pageUrl": "https://musocasturies.org/sedes/casa-de-cultura-de-cangues-donis/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/casa-de-cultura-de-cangues-donis/"
+      ],
+      "sourceName": "Casa de cultura",
+      "sourceAddress": "C/ Cárcel, 13. 33550 Cangues d'Onís",
+      "sourceLocality": "Cangues d'Onís",
+      "verifiedAddress": "C/ Cárcel, 13. 33550 Cangues d'Onís",
+      "municipality": "Cangues d'Onís",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "casa-de-cultura-de-llanes",
+        "name": "Casa Municipal de Cultura",
+        "locality": "Llanes",
+        "pageUrl": "https://musocasturies.org/sedes/casa-de-cultura-de-llanes/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/casa-de-cultura-de-llanes/"
+      ],
+      "sourceName": "Casa municipal de cultura",
+      "sourceAddress": "C/ Posada Herrera, 4. 33500, Llanes",
+      "sourceLocality": "Llanes",
+      "verifiedAddress": "C/ Posada Herrera, s/n. 33500 Llanes",
+      "municipality": "Llanes",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "casa-de-cultura-teodoro-cuesta",
+        "name": "Casa de cultura Teodoro Cuesta",
+        "locality": "Mieres",
+        "pageUrl": "https://musocasturies.org/sedes/casa-de-cultura-teodoro-cuesta/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/casa-de-cultura-teodoro-cuesta/"
+      ],
+      "sourceName": "Casa de cultura Teodoro Cuesta",
+      "sourceAddress": "Calle Manuel Llaneza 33600, 8 Mieres",
+      "sourceLocality": "Mieres",
+      "verifiedAddress": "Calle Manuel Llaneza 33600, 8 Mieres",
+      "municipality": "Mieres",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "centro-niemeyer",
+        "name": "Centro Niemeyer",
+        "locality": "Avilés",
+        "pageUrl": "https://musocasturies.org/sedes/centro-niemeyer/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/centro-niemeyer/"
+      ],
+      "sourceName": "Centro Niemeyer",
+      "sourceAddress": "Avda. del Zinc, s/n. 33490, Avilés",
+      "sourceLocality": "Avilés",
+      "verifiedAddress": "Avda. del Zinc, s/n. 33490, Avilés",
+      "municipality": "Avilés",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "centro-polivalente-integrado-de-lugones",
+        "name": "CPI Llugones",
+        "locality": "Llugones",
+        "pageUrl": "https://musocasturies.org/sedes/centro-polivalente-integrado-de-lugones/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/centro-polivalente-integrado-de-lugones/"
+      ],
+      "sourceName": "Centro polivalente integrado",
+      "sourceAddress": "C/ de Leopoldo Lugones, 31 33420 Lugones",
+      "sourceLocality": "Lugones",
+      "verifiedAddress": "C/ de Leopoldo Lugones, 31 33420 LLugones",
+      "municipality": "Siero",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "cine-felgueroso",
+        "name": "Cine Felgueroso",
+        "locality": "Sama",
+        "pageUrl": "https://musocasturies.org/sedes/cine-felgueroso/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/cine-felgueroso/"
+      ],
+      "sourceName": "Cine Felgueroso",
+      "sourceAddress": "C/ Dorado, 25. 33900 Llangréu",
+      "sourceLocality": "Llangréu",
+      "verifiedAddress": "C/ Dorado, 25. 33900 Llangréu",
+      "municipality": "Llangréu",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "cmi-el-llano",
+        "name": "CMI El Llano",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/cmi-el-llano/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/cmi-el-llano/"
+      ],
+      "sourceName": "CMI el Llano",
+      "sourceAddress": "C/ Río de Oro, 37. 33209, Xixón",
+      "sourceLocality": "Xixón",
+      "verifiedAddress": "C/ Río de Oro, 37. 33209, Xixón",
+      "municipality": "Xixón",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "cmi-gijon-sur",
+        "name": "CMI Xixón Sur",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/cmi-gijon-sur/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/cmi-gijon-sur/"
+      ],
+      "sourceName": "CMI Gijón sur",
+      "sourceAddress": "C/ Ramón Areces, 7. 33210, Xixón",
+      "sourceLocality": "Xixón",
+      "verifiedAddress": "C/ Ramón Areces, 7. 33210, Xixón",
+      "municipality": "Xixón",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "cpi-casino-de-lieres",
+        "name": "CPI Casino de Lieres",
+        "locality": "Lieres",
+        "pageUrl": "https://musocasturies.org/sedes/cpi-casino-de-lieres/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/cpi-casino-de-lieres/"
+      ],
+      "sourceName": "CPI Casino de Lieres",
+      "sourceAddress": "La Pedrera, S/N 33510 Pola de Siero",
+      "sourceLocality": "Pola de Siero",
+      "verifiedAddress": "La Pedrera, s/n, 33580 Lieres",
+      "municipality": "Siero",
+      "verificationNote": "Centro Cultural Polivalente Casino de Lieres; no está en La Pola Siero."
+    },
+    {
+      "record": {
+        "id": "el-cafe-de-macondo",
+        "name": "El Café de Macondo",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/el-cafe-de-macondo/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/el-cafe-de-macondo/"
+      ],
+      "sourceName": "El Café de Macondo",
+      "sourceAddress": "Plaza Ciudad de la Habana, 3. 33212, Xixón",
+      "sourceLocality": "Xixón",
+      "verifiedAddress": "Plaza Ciudad de la Habana, 3. 33212, Xixón",
+      "municipality": "Xixón",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "escuela-de-comercio",
+        "name": "Escuela de Comercio",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/escuela-de-comercio/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/escuela-de-comercio/"
+      ],
+      "sourceName": "Escuela de comercio",
+      "sourceAddress": "C/ Francisco Tomás y Valiente. 33201, Xixón",
+      "sourceLocality": "Xixón",
+      "verifiedAddress": "C/ Francisco Tomás y Valiente. 33201, Xixón",
+      "municipality": "Xixón",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "la-llocura-llibreria-cafe",
+        "name": "La Llocura Llibrería-Café",
+        "locality": "Mieres",
+        "pageUrl": "https://musocasturies.org/sedes/la-llocura-llibreria-cafe/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/la-llocura-llibreria-cafe/"
+      ],
+      "sourceName": "La Llocura llibrería-café",
+      "sourceAddress": "C. Aller, 1 33600 Mieres",
+      "sourceLocality": "Mieres",
+      "verifiedAddress": "C. Aller, 1 33600 Mieres",
+      "municipality": "Mieres",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "la-revoltosa",
+        "name": "La Revoltosa",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/la-revoltosa/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/la-revoltosa/"
+      ],
+      "sourceName": "La Revoltosa",
+      "sourceAddress": "C/ Juan Alonso, 12. 33201, Xixón",
+      "sourceLocality": "Xixón",
+      "verifiedAddress": "C/ Juan Alonso, 12. 33201, Xixón",
+      "municipality": "Xixón",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "nuevo-teatro",
+        "name": "Teatro José León Delestal",
+        "locality": "La Felguera",
+        "pageUrl": "https://musocasturies.org/sedes/nuevo-teatro/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/nuevo-teatro/"
+      ],
+      "sourceName": "Teatro José León Delestal",
+      "sourceAddress": "C/ Inmobiliaria Setsa, s/n. 33930 Llangréu",
+      "sourceLocality": "Llangréu",
+      "verifiedAddress": "C/ Inmobiliaria Setsa, s/n. 33930 La Felguera",
+      "municipality": "Llangréu",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "plato-de-laboral-centro-de-arte",
+        "name": "Plató de LABoral Centro de Arte",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/plato-de-laboral-centro-de-arte/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/plato-de-laboral-centro-de-arte/"
+      ],
+      "sourceName": "Plató de LABoral Centro de Arte",
+      "sourceAddress": null,
+      "sourceLocality": null,
+      "verifiedAddress": "Los Prados, 121, 33203 Xixón, Asturias",
+      "verificationNote": "Dentro de LABoral Centro de Arte y Creación Industrial.",
+      "municipality": "Xixón"
+    },
+    {
+      "record": {
+        "id": "teatro-auditorio-siero",
+        "name": "Teatro Auditorio",
+        "locality": "La Pola Siero",
+        "pageUrl": "https://musocasturies.org/sedes/teatro-auditorio-siero/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/teatro-auditorio-siero/"
+      ],
+      "sourceName": "Teatro Auditorio",
+      "sourceAddress": "C/ Don Belarmino García Roza, 4. 33510, La Pola Siero",
+      "sourceLocality": "La Pola Siero",
+      "verifiedAddress": "C/ Don Belarmino García Roza, 4. 33510, La Pola Siero",
+      "municipality": "Siero",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "teatro-de-la-laboral",
+        "name": "Teatro de la Laboral",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/teatro-de-la-laboral/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/teatro-de-la-laboral/"
+      ],
+      "sourceName": "Teatro de la Laboral",
+      "sourceAddress": null,
+      "sourceLocality": null,
+      "verifiedAddress": "C/ Luis Moya Blanco, 261, 33203 Xixón, Asturias",
+      "verificationNote": "Dirección oficial del recinto y del teatro; no usar el n.º 121 ni el código postal 33394.",
+      "municipality": "Xixón"
+    },
+    {
+      "record": {
+        "id": "teatro-filarmonica",
+        "name": "Teatro Filarmónica",
+        "locality": "Uviéu",
+        "pageUrl": "https://musocasturies.org/sedes/teatro-filarmonica/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/teatro-filarmonica/"
+      ],
+      "sourceName": "Teatro Filarmónica",
+      "sourceAddress": "C/ Mendizábal, 3. 33003, Uviéu",
+      "sourceLocality": "Uviéu",
+      "verifiedAddress": "C/ Mendizábal, 3. 33003, Uviéu",
+      "municipality": "Uviéu",
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "id": "toma-3",
+        "name": "Toma 3",
+        "locality": "Xixón",
+        "pageUrl": "https://musocasturies.org/sedes/toma-3/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/sedes/toma-3/"
+      ],
+      "sourceName": "Toma 3",
+      "sourceAddress": "C. Marqués de Casa Valdés, 27 33202 Gijón",
+      "sourceLocality": "Gijón",
+      "verifiedAddress": "C. Marqués de Casa Valdés, 27 33202 Xixón",
+      "municipality": "Xixón",
+      "verificationNote": null
+    }
+  ]
+}

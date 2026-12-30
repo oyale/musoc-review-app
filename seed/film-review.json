@@ -1,0 +1,1294 @@
+{
+  "schemaVersion": 1,
+  "candidateSource": "build/film-candidates.json",
+  "pdfSource": "sources/programa-web-MUSOC2027.pdf",
+  "films": [
+    {
+      "filmId": "a-riano-vivo",
+      "title": "A Riaño vivo",
+      "pageUrl": "",
+      "webYear": null,
+      "webDurationMinutes": null,
+      "candidateDurationMinutes": 16,
+      "pdfMatches": [
+        {
+          "pdfPage": 34,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        }
+      ],
+      "yearCheck": "not-listed-in-pdf",
+      "reviewStatus": "needs-review",
+      "reviewFlags": [
+        "runtime-not-found-in-program-pdf"
+      ],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "film-without-individual-page",
+        "tmdb-entry-missing",
+        "poster-missing",
+        "runtime-not-found-in-program-pdf"
+      ]
+    },
+    {
+      "filmId": "a-sparrows-song",
+      "title": "A sparrow’s song",
+      "pageUrl": "",
+      "webYear": 2025,
+      "webDurationMinutes": 10,
+      "candidateDurationMinutes": 10,
+      "pdfMatches": [
+        {
+          "pdfPage": 22,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 23,
+          "yearPresent": true,
+          "pdfMinutes": [
+            10
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "awake",
+      "title": "Awake",
+      "pageUrl": "",
+      "webYear": 2026,
+      "webDurationMinutes": 5,
+      "candidateDurationMinutes": 5,
+      "pdfMatches": [
+        {
+          "pdfPage": 22,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 23,
+          "yearPresent": true,
+          "pdfMinutes": [
+            5
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 27,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "cemento",
+      "title": "Cemento",
+      "pageUrl": "",
+      "webYear": 2026,
+      "webDurationMinutes": 16,
+      "candidateDurationMinutes": 16,
+      "pdfMatches": [
+        {
+          "pdfPage": 25,
+          "yearPresent": true,
+          "pdfMinutes": [
+            16
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 27,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "image-hosted-externally"
+      ]
+    },
+    {
+      "filmId": "citizen-osama",
+      "title": "Citizen Osama",
+      "pageUrl": "https://musocasturies.org/peliculas/citizen-osama/",
+      "webYear": 2026,
+      "webDurationMinutes": 68,
+      "candidateDurationMinutes": 68,
+      "pdfMatches": [
+        {
+          "pdfPage": 20,
+          "yearPresent": true,
+          "pdfMinutes": [
+            68
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            68
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "diario-de-una-camarera",
+      "title": "Diario de una camarera",
+      "pageUrl": "https://musocasturies.org/peliculas/diario-de-una-camarera/",
+      "webYear": 2026,
+      "webDurationMinutes": 94,
+      "candidateDurationMinutes": 94,
+      "pdfMatches": [
+        {
+          "pdfPage": 9,
+          "yearPresent": true,
+          "pdfMinutes": [
+            94
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            94
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "dua",
+      "title": "DUA",
+      "pageUrl": "https://musocasturies.org/peliculas/dua/",
+      "webYear": 2026,
+      "webDurationMinutes": 99,
+      "candidateDurationMinutes": 99,
+      "pdfMatches": [
+        {
+          "pdfPage": 5,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 10,
+          "yearPresent": true,
+          "pdfMinutes": [
+            99
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            99
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "el-cuerpo-de-cristo",
+      "title": "El cuerpo de Cristo",
+      "pageUrl": "",
+      "webYear": 2025,
+      "webDurationMinutes": 12,
+      "candidateDurationMinutes": 12,
+      "pdfMatches": [
+        {
+          "pdfPage": 25,
+          "yearPresent": true,
+          "pdfMinutes": [
+            12
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "elles",
+      "title": "Elles",
+      "pageUrl": "https://musocasturies.org/peliculas/elles/",
+      "webYear": 2026,
+      "webDurationMinutes": 72,
+      "candidateDurationMinutes": 72,
+      "pdfMatches": [
+        {
+          "pdfPage": 8,
+          "yearPresent": true,
+          "pdfMinutes": [
+            72
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            72
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "ensayos-para-una-revolucion",
+      "title": "Ensayos para una revolución",
+      "pageUrl": "https://musocasturies.org/peliculas/ensayos-para-una-revolucion/",
+      "webYear": 2026,
+      "webDurationMinutes": 95,
+      "candidateDurationMinutes": 95,
+      "pdfMatches": [
+        {
+          "pdfPage": 18,
+          "yearPresent": true,
+          "pdfMinutes": [
+            95
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            95
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "esto-esta-frio",
+      "title": "Esto está frío",
+      "pageUrl": "",
+      "webYear": 2025,
+      "webDurationMinutes": 23,
+      "candidateDurationMinutes": 23,
+      "pdfMatches": [
+        {
+          "pdfPage": 22,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 23,
+          "yearPresent": true,
+          "pdfMinutes": [
+            23
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "gaulana",
+      "title": "Gaulana",
+      "pageUrl": "https://musocasturies.org/peliculas/gaulana/",
+      "webYear": 2026,
+      "webDurationMinutes": 61,
+      "candidateDurationMinutes": 61,
+      "pdfMatches": [
+        {
+          "pdfPage": 10,
+          "yearPresent": true,
+          "pdfMinutes": [
+            61
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            61
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "i-plant-my-hand-in-the-garden",
+      "title": "I plant my hand in the garden",
+      "pageUrl": "https://musocasturies.org/peliculas/i-plant-my-hand-in-the-garden/",
+      "webYear": 2026,
+      "webDurationMinutes": 83,
+      "candidateDurationMinutes": 83,
+      "pdfMatches": [
+        {
+          "pdfPage": 7,
+          "yearPresent": true,
+          "pdfMinutes": [
+            83
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            83
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "into-the-forest",
+      "title": "Into the forest",
+      "pageUrl": "",
+      "webYear": 2026,
+      "webDurationMinutes": 9,
+      "candidateDurationMinutes": 9,
+      "pdfMatches": [
+        {
+          "pdfPage": 26,
+          "yearPresent": true,
+          "pdfMinutes": [
+            109
+          ],
+          "durationPresent": false
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "needs-review",
+      "reviewFlags": [
+        "runtime-differs-from-program-pdf"
+      ],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing",
+        "runtime-differs-from-program-pdf"
+      ]
+    },
+    {
+      "filmId": "kabul-between-prayers",
+      "title": "Kabul between prayers",
+      "pageUrl": "https://musocasturies.org/peliculas/kabul-between-prayers/",
+      "webYear": 2026,
+      "webDurationMinutes": 102,
+      "candidateDurationMinutes": 102,
+      "pdfMatches": [
+        {
+          "pdfPage": 20,
+          "yearPresent": true,
+          "pdfMinutes": [
+            102
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            102
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "kiboko",
+      "title": "Kiboko",
+      "pageUrl": "",
+      "webYear": 2026,
+      "webDurationMinutes": 23,
+      "candidateDurationMinutes": 23,
+      "pdfMatches": [
+        {
+          "pdfPage": 22,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 23,
+          "yearPresent": true,
+          "pdfMinutes": [
+            23
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "la-buena-hija",
+      "title": "La buena hija",
+      "pageUrl": "https://musocasturies.org/peliculas/la-buena-hija/",
+      "webYear": 2025,
+      "webDurationMinutes": 101,
+      "candidateDurationMinutes": 101,
+      "pdfMatches": [
+        {
+          "pdfPage": 16,
+          "yearPresent": true,
+          "pdfMinutes": [
+            101
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            101
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "la-nina-con-los-ojos-ocupados",
+      "title": "La niña con los ojos ocupados",
+      "pageUrl": null,
+      "webYear": 2024,
+      "webDurationMinutes": 8,
+      "candidateDurationMinutes": 8,
+      "pdfMatches": [
+        {
+          "pdfPage": 26,
+          "yearPresent": true,
+          "pdfMinutes": [
+            8
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "film-without-individual-page",
+        "tmdb-entry-missing",
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "la-noche-de-la-infancia",
+      "title": "La noche de la infancia",
+      "pageUrl": "https://musocasturies.org/peliculas/la-noche-de-la-infancia/",
+      "webYear": 2026,
+      "webDurationMinutes": 93,
+      "candidateDurationMinutes": 93,
+      "pdfMatches": [
+        {
+          "pdfPage": 11,
+          "yearPresent": true,
+          "pdfMinutes": [
+            93
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            93
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "lejos-de-los-arboles",
+      "title": "Lejos de los árboles",
+      "pageUrl": "https://musocasturies.org/peliculas/lejos-de-los-arboles/",
+      "webYear": 2026,
+      "webDurationMinutes": 120,
+      "candidateDurationMinutes": 120,
+      "pdfMatches": [
+        {
+          "pdfPage": 17,
+          "yearPresent": true,
+          "pdfMinutes": [
+            121
+          ],
+          "durationPresent": false
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            121
+          ],
+          "durationPresent": false
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "needs-review",
+      "reviewFlags": [
+        "runtime-differs-from-program-pdf"
+      ],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "runtime-differs-from-program-pdf"
+      ]
+    },
+    {
+      "filmId": "los-andares",
+      "title": "Los andares",
+      "pageUrl": "https://musocasturies.org/peliculas/los-andares/",
+      "webYear": 2026,
+      "webDurationMinutes": 28,
+      "candidateDurationMinutes": 28,
+      "pdfMatches": [
+        {
+          "pdfPage": 31,
+          "yearPresent": false,
+          "pdfMinutes": [
+            28
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "not-listed-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "los-carpinchos",
+      "title": "Los carpinchos",
+      "pageUrl": "https://musocasturies.org/peliculas/los-carpinchos/",
+      "webYear": 2024,
+      "webDurationMinutes": 11,
+      "candidateDurationMinutes": 11,
+      "pdfMatches": [
+        {
+          "pdfPage": 26,
+          "yearPresent": true,
+          "pdfMinutes": [
+            11
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 32,
+          "yearPresent": true,
+          "pdfMinutes": [],
+          "durationPresent": null
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "mala-reputacion",
+      "title": "Mala reputación",
+      "pageUrl": "https://musocasturies.org/peliculas/mala-reputacion/",
+      "webYear": 2024,
+      "webDurationMinutes": 78,
+      "candidateDurationMinutes": 78,
+      "pdfMatches": [
+        {
+          "pdfPage": 19,
+          "yearPresent": true,
+          "pdfMinutes": [
+            78
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 29,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            78
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "marie-madeleine",
+      "title": "Marie Madeleine",
+      "pageUrl": "https://musocasturies.org/peliculas/marie-madeleine/",
+      "webYear": 2026,
+      "webDurationMinutes": 104,
+      "candidateDurationMinutes": 104,
+      "pdfMatches": [
+        {
+          "pdfPage": 13,
+          "yearPresent": true,
+          "pdfMinutes": [
+            104
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            104
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "image-hosted-externally"
+      ]
+    },
+    {
+      "filmId": "no-hay-camino",
+      "title": "No hay camino",
+      "pageUrl": "",
+      "webYear": 2026,
+      "webDurationMinutes": 18,
+      "candidateDurationMinutes": 18,
+      "pdfMatches": [
+        {
+          "pdfPage": 24,
+          "yearPresent": true,
+          "pdfMinutes": [
+            18
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "porque-hoy-es-sabado",
+      "title": "Porque hoy es sábado",
+      "pageUrl": "",
+      "webYear": 2025,
+      "webDurationMinutes": 12,
+      "candidateDurationMinutes": 12,
+      "pdfMatches": [
+        {
+          "pdfPage": 25,
+          "yearPresent": true,
+          "pdfMinutes": [
+            12
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 27,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "prosecution",
+      "title": "Prosecution",
+      "pageUrl": "https://musocasturies.org/peliculas/prosecution/",
+      "webYear": 2026,
+      "webDurationMinutes": 113,
+      "candidateDurationMinutes": 113,
+      "pdfMatches": [
+        {
+          "pdfPage": 19,
+          "yearPresent": true,
+          "pdfMinutes": [
+            113
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            113
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "prout",
+      "title": "Prout",
+      "pageUrl": "",
+      "webYear": 2025,
+      "webDurationMinutes": 9,
+      "candidateDurationMinutes": 9,
+      "pdfMatches": [
+        {
+          "pdfPage": 26,
+          "yearPresent": true,
+          "pdfMinutes": [
+            9
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "quienes-se-quedan",
+      "title": "Quienes se quedan",
+      "pageUrl": "https://musocasturies.org/peliculas/quienes-se-quedan/",
+      "webYear": 2025,
+      "webDurationMinutes": 45,
+      "candidateDurationMinutes": 45,
+      "pdfMatches": [
+        {
+          "pdfPage": 12,
+          "yearPresent": true,
+          "pdfMinutes": [
+            45
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            45
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "salen-las-lobas",
+      "title": "Salen las lobas",
+      "pageUrl": "https://musocasturies.org/peliculas/salen-las-lobas/",
+      "webYear": 2026,
+      "webDurationMinutes": 85,
+      "candidateDurationMinutes": 85,
+      "pdfMatches": [
+        {
+          "pdfPage": 15,
+          "yearPresent": true,
+          "pdfMinutes": [
+            85
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 30,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            85
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "seis-meses-en-el-edificio-rosa-con-azul",
+      "title": "Seis meses en el edificio rosa con azul",
+      "pageUrl": "https://musocasturies.org/peliculas/seis-meses-en-el-edificio-rosa-con-azul/",
+      "webYear": 2026,
+      "webDurationMinutes": 105,
+      "candidateDurationMinutes": 105,
+      "pdfMatches": [
+        {
+          "pdfPage": 33,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            105
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "not-listed-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "siemprevivas",
+      "title": "Siemprevivas",
+      "pageUrl": "https://musocasturies.org/peliculas/siemprevivas/",
+      "webYear": 2026,
+      "webDurationMinutes": 75,
+      "candidateDurationMinutes": 75,
+      "pdfMatches": [
+        {
+          "pdfPage": 15,
+          "yearPresent": true,
+          "pdfMinutes": [
+            75
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            75
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "sombra-nomada",
+      "title": "Sombra nómada",
+      "pageUrl": "https://musocasturies.org/peliculas/sombra-nomada/",
+      "webYear": 2025,
+      "webDurationMinutes": 82,
+      "candidateDurationMinutes": 82,
+      "pdfMatches": [
+        {
+          "pdfPage": 13,
+          "yearPresent": true,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            82
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "tangles",
+      "title": "Tangles",
+      "pageUrl": "https://musocasturies.org/peliculas/tangles/",
+      "webYear": 2026,
+      "webDurationMinutes": 101,
+      "candidateDurationMinutes": 101,
+      "pdfMatches": [
+        {
+          "pdfPage": 8,
+          "yearPresent": true,
+          "pdfMinutes": [
+            101
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            101
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "te-dejo-el-mar",
+      "title": "Te dejo el mar",
+      "pageUrl": "",
+      "webYear": 2025,
+      "webDurationMinutes": 15,
+      "candidateDurationMinutes": 15,
+      "pdfMatches": [
+        {
+          "pdfPage": 24,
+          "yearPresent": true,
+          "pdfMinutes": [
+            15
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "tender-loving-care",
+      "title": "Tender loving care",
+      "pageUrl": "https://musocasturies.org/peliculas/tender-loving-care/",
+      "webYear": 2026,
+      "webDurationMinutes": 107,
+      "candidateDurationMinutes": 107,
+      "pdfMatches": [
+        {
+          "pdfPage": 21,
+          "yearPresent": true,
+          "pdfMinutes": [
+            107
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 33,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 37,
+          "yearPresent": false,
+          "pdfMinutes": [
+            107
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "tmwyh",
+      "title": "TMWYH",
+      "pageUrl": "",
+      "webYear": 2026,
+      "webDurationMinutes": 17,
+      "candidateDurationMinutes": 17,
+      "pdfMatches": [
+        {
+          "pdfPage": 24,
+          "yearPresent": true,
+          "pdfMinutes": [
+            17
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "todo-es-carcel",
+      "title": "Todo es cárcel",
+      "pageUrl": "https://musocasturies.org/peliculas/todo-es-carcel/",
+      "webYear": 2026,
+      "webDurationMinutes": 109,
+      "candidateDurationMinutes": 109,
+      "pdfMatches": [
+        {
+          "pdfPage": 17,
+          "yearPresent": true,
+          "pdfMinutes": [
+            109
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 33,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            109
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "visite-en-terre-irradiee",
+      "title": "Visite en terre irradiée",
+      "pageUrl": "",
+      "webYear": 2026,
+      "webDurationMinutes": 19,
+      "candidateDurationMinutes": 19,
+      "pdfMatches": [
+        {
+          "pdfPage": 24,
+          "yearPresent": true,
+          "pdfMinutes": [
+            19
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "where-is-samuel",
+      "title": "Where is Samuel?",
+      "pageUrl": "",
+      "webYear": 2025,
+      "webDurationMinutes": 5,
+      "candidateDurationMinutes": 5,
+      "pdfMatches": [
+        {
+          "pdfPage": 25,
+          "yearPresent": true,
+          "pdfMinutes": [
+            5
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": [
+        "film-without-individual-page",
+        "poster-selection-needs-review",
+        "tmdb-entry-missing",
+        "poster-missing"
+      ]
+    },
+    {
+      "filmId": "with-love-and-rage",
+      "title": "With love and rage",
+      "pageUrl": "https://musocasturies.org/peliculas/with-love-and-rage/",
+      "webYear": 2026,
+      "webDurationMinutes": 43,
+      "candidateDurationMinutes": 43,
+      "pdfMatches": [
+        {
+          "pdfPage": 14,
+          "yearPresent": true,
+          "pdfMinutes": [
+            43
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 30,
+          "yearPresent": false,
+          "pdfMinutes": [],
+          "durationPresent": null
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            43
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    },
+    {
+      "filmId": "wolobougou",
+      "title": "Wolobougou",
+      "pageUrl": "https://musocasturies.org/peliculas/wolobougou/",
+      "webYear": 2025,
+      "webDurationMinutes": 66,
+      "candidateDurationMinutes": 66,
+      "pdfMatches": [
+        {
+          "pdfPage": 12,
+          "yearPresent": true,
+          "pdfMinutes": [
+            66
+          ],
+          "durationPresent": true
+        },
+        {
+          "pdfPage": 36,
+          "yearPresent": false,
+          "pdfMinutes": [
+            66
+          ],
+          "durationPresent": true
+        }
+      ],
+      "yearCheck": "present-in-pdf",
+      "reviewStatus": "title-and-runtime-confirmed",
+      "reviewFlags": [],
+      "mediaReviewStatus": "pending",
+      "sourceIssues": []
+    }
+  ]
+}

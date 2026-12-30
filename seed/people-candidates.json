@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "sourceGeneratedAt": "2026-12-30T01:11:57Z",
+  "people": [
+    {
+      "record": {
+        "id": "adela-omid",
+        "name": "Adela Omid",
+        "identityPending": false,
+        "role": "Refugiada afgana de origen hazara residente en Asturias",
+        "bio": "Adela Omid es una refugiada afgana de origen hazara residente en Asturias (con vinculación a Gijón) que llegó a España el 23 de agosto de 2021 tras la vuelta de los talibanes al poder. Su trayectoria se ha dado a conocer en medios y espacios educativos por su testimonio sobre el exilio, los derechos de las mujeres afganas y su integración en el Principado",
+        "imageUrl": "https://el21asturias.es/wp-content/uploads/2026/04/DSC06986-2048x1365.jpeg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/voces-que-vencen-al-miedo/"
+      ],
+      "sourceParticipant": "Adela Omid"
+    },
+    {
+      "record": {
+        "id": "ainhoa-mancha-garcia",
+        "name": "Ainhoa Mancha Garcia",
+        "identityPending": false,
+        "role": "Integrante de la asociación Identidad para Ellos y Ellas",
+        "bio": "Ainhoa Mancha García forma parte de la asociación Identidad para Ellos y Ellas (IPE), entidad sin ánimo de lucro creada en 2002 y con sede en Gijón dedicada a defender los derechos de la infancia, la adolescencia y la juventud, así como a acompañar a jóvenes extutelados en su transición a la vida adulta.",
+        "imageUrl": null,
+        "pageUrl": null
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "person-image-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso/"
+      ],
+      "sourceParticipant": "Ainhoa Mancha Garcia"
+    },
+    {
+      "record": {
+        "id": "alfredo-andreu",
+        "name": "Alfredo Andreu",
+        "identityPending": false,
+        "role": "Farmacéutico, nutricionista, director de cine, guionista, actor y escritor",
+        "bio": "Alfredo Andreu Ríos es director, guionista y escritor. Tras licenciarse en Farmacia, se formó en dirección en The New York Film Academy y en la escuela CEV de Madrid. También estudió interpretación y participó como actor en la serie Néboa (RTVE). Ha dirigido cinco cortometrajes —entre ellos Te dejo el mar, Negociadora y Mi vecino Yuan— y en 2024 fue reconocido como Talento Emergente Aragonés por el Gobierno de Aragón.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/images-3.jpg",
+        "pageUrl": "https://musocasturies.org/?post_type=personas&p=29276"
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "source-page-404"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/luciana-espinoza-y-alfredo-andreu/"
+      ],
+      "sourceParticipant": "Alfredo Andreu"
+    },
+    {
+      "record": {
+        "id": "andrea-lobo",
+        "name": "Andrea Lobo",
+        "identityPending": false,
+        "role": "Artista multidisciplinar y narradora oral",
+        "bio": "Andrea Lobo. Artista multidisciplinar y narradora oral, vinculada al mundo de las artes escénicas, los títeres y la difusión de la lengua y la cultura asturianas. Desarrolla su trabajo especialmente en el ámbito de la narración oral infantil y familiar, combinando cuentos, teatro, marionetas, objetos y música en directo",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/andrealobo.jpg",
+        "pageUrl": "https://musocasturies.org/?post_type=personas&p=29339"
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "source-page-404"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sesion-ii/"
+      ],
+      "sourceParticipant": "Andrea Lobo"
+    },
+    {
+      "record": {
+        "id": "bruno-alvarez",
+        "name": "Bruno Álvarez",
+        "identityPending": false,
+        "role": "Cofundador y coordinador de No Name Kitchen",
+        "bio": "Bruno Álvarez (Bruno Álvarez Contreras) es un activista y ex tripulante de cabina de Gijón, cofundador y vinculado a la dirección/coordinación de No Name Kitchen, una organización independiente de ayuda humanitaria y denuncia de abusos en rutas migratorias.",
+        "imageUrl": "https://directa.cat/app/uploads/2026/02/MG_7972-1-scaled.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/"
+      ],
+      "sourceParticipant": "Bruno Álvarez. Cofundador y coordinador de No Name Kitchen."
+    },
+    {
+      "record": {
+        "id": "claudia-estrada-tarasco",
+        "name": "Claudia Estrada Tarascó",
+        "identityPending": false,
+        "role": "Directora y guionista de ficción y documental",
+        "bio": "Claudia Estrada Tarascó. Directora y guionista de ficción y documental nacida en Valencia en 1997.\n\nGraduada en Comunicación Audiovisual por la Universidad Politécnica de València, es máster en Producción Artística y cursa el máster en Documental en la ESCAC.\n\nSu filmografía incluye los cortos ¿Cómo fue tu vida, abuela? (2019, ganador del X Festival de Clipmetrajes de Manos Unidas), Las flores que arrancas (2020, seleccionado en Málaga y Cinema Jove), Las heridas de mi casa (2021), Tot crema (2023, mejor cortometraje valenciano en Notodofilmfest), Vigilia (2025) y Loquilla mía (2025).\n\nSalen las lobas, se estrenó en la 71.ª edición de la SEMINCI, donde ganó el Premio Seminci Joven y el Premio del Público Punto de Encuentro.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/claudia-estrada.jpg",
+        "pageUrl": "https://musocasturies.org/personas/claudia-estrada-tarasco/"
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso/",
+        "https://musocasturies.org/personas/claudia-estrada-tarasco/"
+      ],
+      "sourceParticipant": "Claudia Estrada"
+    },
+    {
+      "record": {
+        "id": "claudia-lera",
+        "name": "Claudia Lera",
+        "identityPending": false,
+        "role": "Educadora social y presidenta del CMPA",
+        "bio": "Claudia Lera García es educadora social y presidenta del Conseyu de la Mocedá del Principáu d'Asturies (CMPA). En el ámbito profesional trabaja en Asturias como educadora social vinculada a la Asociación Los Glayus desde octubre de 2021, tras una etapa previa en la Fundación Hogar de San José en Gijón en septiembre de ese mismo año.",
+        "imageUrl": "https://dialogojuventud.cje.org/wp-content/uploads/2023/09/8.-Claudia.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso/"
+      ],
+      "sourceParticipant": "Claudia Lera"
+    },
+    {
+      "record": {
+        "id": "david-varela",
+        "name": "David Varela",
+        "identityPending": false,
+        "role": "Músico y artesano de instrumentos",
+        "bio": "David Varela nació en Gijón en 1975. Es músico por tradición familiar, se inicia muy joven en solfeo y canto con el maestro Enrique Somoano, en el Ateneo Obrero de La Calzada. Se introduce en el mundo de la percusión tradicional asturiana en 1986, encaminado por su hermano, el gaitero Juan Carlos Varela. Tras recibir una beca por el Taller de Músicos de la Fundación Municipal de Cultura, Educación y Universidad Popular (Gijón), en 1993, funda el Grupo Folk “Llaimo” y prosigue su andadura con varios otros para la divulgación e investigación de música y baile tradicionales de Asturias. En la actualidad, además de seguir envuelto en todos los proyectos anteriormente citados, comparte estas actividades con la labor de artesano lutier, realizando reconstrucciones y reparaciones de instrumentos antiguos y populares asturianos. Ha tocado en tantas formaciones que es imposible mencionar a todas, pues ha participado en más de cien grabaciones, espectáculos y colaboraciones tanto de la escena musical como de la teatral.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2025/12/David-Varela-Web.jpg",
+        "pageUrl": "https://musocasturies.org/personas/david-varela/"
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-infantil/",
+        "https://musocasturies.org/personas/david-varela/"
+      ],
+      "sourceParticipant": "David Varela"
+    },
+    {
+      "record": {
+        "id": "julia-de-paz-solvas",
+        "name": "Júlia de Paz Solvas",
+        "identityPending": false,
+        "role": "Directora de cine y guionista",
+        "bio": "Júlia de Paz Solvas (Sant Cugat, 1995) es directora de cine y guionista, graduada en Dirección Cinematográfica por la ESCAC.\n\nSuele centrar su trabajo en mujeres en la sociedad contemporánea, vínculos familiares, crítica social, perspectiva de género y el cruce entre documental y ficción.\n\nSu cortometraje de graduación, Ama, dio lugar a su primer largometraje homónimo, premiado en el Festival de Málaga y seleccionado en varios festivales internacionales.\n\nHa sido coguionista de la serie Querer junto a Alauda Ruiz de Azúa y Eduard Sola.\n\nSu última película, La buena hija (2025), se basa en su cortometraje Harta, premiado en festivales como Clermont-Ferrand, Málaga, Alcine, así como en los premios Gaudí.\n\nCon La buena hija recibió el Gran Premio a la Mejor Película y Premio del Público en el Festival de Cine de Tallin.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2022/12/JULIA-DE-PAZ.jpg",
+        "pageUrl": "https://musocasturies.org/personas/julia-de-paz-solvas/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/julia-de-paz-solvas/",
+        "https://musocasturies.org/personas/julia-de-paz-solvas/"
+      ],
+      "sourceParticipant": "Júlia de Paz Solvas"
+    },
+    {
+      "record": {
+        "id": "khadija-amin",
+        "name": "Khadija Amin",
+        "identityPending": false,
+        "role": "Periodista, activista feminista y refugiada afgana",
+        "bio": "Khadija Amin (Kabul, 1993) es una periodista, activista feminista y refugiada afgana exiliada en España desde agosto de 2021, tras la vuelta de los talibanes al poder.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/Khadija-Amin-retrat.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/voces-que-vencen-al-miedo/"
+      ],
+      "sourceParticipant": "Khadija Amin"
+    },
+    {
+      "record": {
+        "id": "leyre-ordonez-castano",
+        "name": "Leyre Ordoñez Castaño",
+        "identityPending": false,
+        "role": "Integrante de la asociación Identidad para Ellos y Ellas",
+        "bio": null,
+        "imageUrl": null,
+        "pageUrl": null
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "person-bio-missing",
+        "person-image-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso/"
+      ],
+      "sourceParticipant": "Leyre Ordoñez Castaño"
+    },
+    {
+      "record": {
+        "id": "luciana-espinoza",
+        "name": "Luciana Espinoza",
+        "identityPending": false,
+        "role": "Directora y productora de cine peruana",
+        "bio": "Luciana Espinoza Hoempler es directora y productora de cine peruana, residente en Barcelona. Su trabajo se centra en el documental y aborda temas como la migración, los derechos de las mujeres y la salud mental. Sus películas construyen relatos íntimos que conectan lo personal con lo político, a partir de narrativas híbridas y del uso de material de archivo y registros móviles como eje central de su lenguaje cinematográfico.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/directora.jpg",
+        "pageUrl": "https://musocasturies.org/?post_type=personas&p=29255"
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "source-page-404"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/luciana-espinoza-y-alfredo-andreu/"
+      ],
+      "sourceParticipant": "Luciana Espinoza"
+    },
+    {
+      "record": {
+        "id": "mar-lopez-zapata",
+        "name": "Mar López Zapata",
+        "identityPending": false,
+        "role": "Periodista y cineasta",
+        "bio": "Mar López Zapata (Medellín, Colombia, 1992). Periodista y cineasta afincada en Barcelona. Se formó en Periodismo y cursó el máster en Teoría y Práctica del Documental Creativo de la Universitat Autònoma de Barcelona (UAB), donde participó como guionista en Lo que dirán (2017), de Nila Núñez Urgell, reconocida como mejor película española en el Festival Internacional de Cine de Gijón.\n\nCompagina la creación cinematográfica con las labores de gestión y producción en la productora Nanouk Films. En 2025 presentó Siemprevivas, su primer largometraje documental como directora, un retrato colectivo de seis trabajadoras sexuales del barrio del Raval de Barcelona que aborda la amistad, la memoria, la identidad y la solidaridad.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/11/mar-lopez-zapata.jpeg",
+        "pageUrl": "https://musocasturies.org/personas/mar-lopez-zapata/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/mar-lopez-zapata/",
+        "https://musocasturies.org/personas/mar-lopez-zapata/"
+      ],
+      "sourceParticipant": "Mar López Zapata"
+    },
+    {
+      "record": {
+        "id": "maria-alcaide",
+        "name": "María Alcaide",
+        "identityPending": false,
+        "role": "Artista visual. Participa en Laboral Centro de Arte y Creación Industrial desarrollando una investigación vinculada al entorno minero de Asturies.",
+        "bio": "María Alcaide (Aracena, 1992) es graduada en Bellas Artes por la Universidad de Sevilla, cursó la Licence en Arts Plastiques en la Université París VIII y tiene un Máster de Investigación en Arte y Diseño por Eina-UAB en Barcelona.\nAdemás de su formación académica, trabaja como artista e investigadora (con un enfoque habitual en la precariedad, el vídeo, la instalación y la experiencia personal) y es fundadora de Grotta Artist Residency.",
+        "imageUrl": "https://assets.metalmagazine.eu/derived/c28dfd77-1445-40f0-a071-92077ddd75cb.jpg/maria-alcaide-metalmagazine-14-1280w.webp",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/militar-con-amor-y-rabia-ecofeminismo-artivismo-accion-intima-y-colectiva/"
+      ],
+      "sourceParticipant": "María Alcaide. Artista visual. Participa en Laboral Centro de Arte y Creación Industrial desarrollando una investigación vinculada al entorno minero de Asturies."
+    },
+    {
+      "record": {
+        "id": "maria-valvidares",
+        "name": "María Valvidares",
+        "identityPending": false,
+        "role": "Profesora de Derecho Constitucional de la Universidad de Oviedo. Integrante de Acción en Red Asturies",
+        "bio": "Profesora contratada doctora de Derecho Constitucional. Ha realizado estancias de investigación en el Istituto Universitario di Fiesole y en la London School of Economics. Se doctoró en la Università degli Studi di Macerata. Ha sido directora de área de Igualdad, apoyo a la Inclusión Responsabilidad social de la Universidad de Oviedo. Actualmente coordina el Máster en Protección Jurídica de las Personas y los Grupos Vulnerables de la Universidad de Oviedo, y co-dirige la revista Diálogos Jurídicos de la Facultad de Derecho. Sus líneas de investigación se centran en el estudio de la Unión Europea y de los derechos fundamentales, con particular atención al derecho a la igualdad y no discriminación. Es autora de una monografía, de 10 capítulos en obras colectivas en editoriales de prestigio (entre otras el CEPC y Marcial Pons), más de 10 artículos en revistas (REDC e Int. J. Human Rights and Constitutional Studies, entre otras) y ha coordinado dos libros colectivos. Ha participado en numerosos seminarios y conferencias, en centros tanto estatales como extranjeros. Ha sido investigadora en varios proyectos, entre ellos dos financiados por el Ministerio de Economía y uno por el Ministero dell’Istruzione, dell’Università e della Ricerca. En 2018 fue elegida técnica de asesoramiento científico en la iniciativa Ciencia en el Parlamento, que impulsó la creación de la Oficina de Ciencia y Tecnología del parlamento.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2024/12/Maria-Valvidares.jpg",
+        "pageUrl": "https://musocasturies.org/personas/maria-ludivina-valvidares-suarez/"
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/de-cuerpos-derechos-y-resistencias/",
+        "https://musocasturies.org/personas/maria-ludivina-valvidares-suarez/"
+      ],
+      "sourceParticipant": "María Valvidares. Profesora de Derecho Constitucional de la Universidad de Oviedo. Integrante de Acción en Red Asturies."
+    },
+    {
+      "record": {
+        "id": "mariajo-baudot",
+        "name": "Mariajo Baudot",
+        "identityPending": false,
+        "role": "Actriz, monologuista, cantante y presentadora",
+        "bio": "Artista asturiana polifacética: cantante, actriz, monologuista y humorista, además de enfermera de profesión. Destaca por su humor irreverente, su capacidad de improvisación y su particular manera de combinar música, teatro y crítica social.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2022/12/MARIAJO-BAUDOT.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/inauguracion-3/"
+      ],
+      "sourceParticipant": "Mariajo Baudot. Artista asturiana polifacética: cantante, actriz, monologuista y humorista, además de enfermera de profesión."
+    },
+    {
+      "record": {
+        "id": "marina-velasco",
+        "name": "Marina Velasco",
+        "identityPending": false,
+        "role": "Artista, ilustradora y docente",
+        "bio": "Marina Velasco (Zaragoza, 1997) es artista, ilustradora y docente. Estudió la carrera de Biología y un máster en profesorado, y posteriormente cursó ilustración en la Escuela Artediez de Madrid, donde reside en la actualidad, compaginando la ilustración con la docencia y la educación ambiental",
+        "imageUrl": "https://www.tebeosfera.com/T3content/img/T3_autores/n/a/velasco_marta_marina.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sesion-i/"
+      ],
+      "sourceParticipant": "Marina Velasco"
+    },
+    {
+      "record": {
+        "id": "marta-garcia",
+        "name": "Marta García",
+        "identityPending": false,
+        "role": "Directora de Mala reputación",
+        "bio": "Marta García. (País Vasco, España, 1986). Cineasta, programadora y distribuidora cinematográfica española afincada en Uruguay desde 2012. Licenciada en Comunicación Audiovisual, cuenta con formación especializada en gestión cultural, migraciones y movilidad humana, relaciones culturales internacionales y políticas de igualdad. Ha colaborado en festivales y espacios cinematográficos como DocMontevideo, CineMigrante, MICGénero, Zinebi y Tenemos Que Ver, desarrollando labores de programación y distribución. También colabora como redactora en LatAm cinema. En 2024 debutó en la dirección cinematográfica junto a Sol Infante con el largometraje documental Mala reputación, estrenado en el Sheffield DocFest, donde aborda la lucha de la activista uruguaya Karina Núñez por los derechos de las trabajadoras sexuales.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/MARTA.jpg",
+        "pageUrl": "https://musocasturies.org/personas/marta-garcia/"
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/de-cuerpos-derechos-y-resistencias/",
+        "https://musocasturies.org/personas/marta-garcia/"
+      ],
+      "sourceParticipant": "Marta García. Directora de Mala reputación ."
+    },
+    {
+      "record": {
+        "id": "meritxell-colell",
+        "name": "Meritxell Colell",
+        "identityPending": false,
+        "role": "Directora de cine, guionista, montadora, productora y docente",
+        "bio": "Meritxell Colell Aparicio (Barcelona, 1983) es una directora de cine, guionista, montadora, productora y docente española.\n\nEl primer largometraje de Meritxell Colell, Con el viento, se estrenó en la sección Forum de la Berlinale y obtuvo la Biznaga de Plata a la mejor película en Zonazine del Festival de Málaga.\n\nEn 2020 codirigió con Lucía Vasallo Transoceánicas y en 2022 estrenó Dúo, por la que obtuvo la Biznaga de Plata a la mejor dirección.\n\nComo montadora ha trabajado en filmes como Estrany riu de Jaume Claret Muxart, del que también es coguionista.\n\nCon Lejos de los árboles ganó en Locarno el Premio FIPRESCI y el Boccalino d’Oro de la crítica independiente suiza.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/meritxell-colell.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/meritxell-colell/"
+      ],
+      "sourceParticipant": "Meritxell Colell"
+    },
+    {
+      "record": {
+        "id": "nadhira-mohamed",
+        "name": "Nadhira Mohamed",
+        "identityPending": false,
+        "role": "Activista y actriz saharaui",
+        "bio": "Nadhira Mohamed (Tinduf, Argelia, 1989) es una actriz y activista de derechos humanos saharaui afincada en España, conocida principalmente por protagonizar Wilaya (2011) y Sombra nómada (Nomad Shadow, 2025).",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/NADHIRA.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/nadhira-mohamed/"
+      ],
+      "sourceParticipant": "Nadhira Mohamed"
+    },
+    {
+      "record": {
+        "id": "natalia-gonzalez",
+        "name": "Natalia González",
+        "identityPending": false,
+        "role": "Cineasta y gestora cultural; impulsora del Festival Euforia",
+        "bio": "Natalia González Martín. Graduada en Comunicación Audiovisual (Bilingüe) por la Universidad Carlos III de Madrid. Tras finalizar sus estudios en 2020, adaptó su perfil hacia el marketing y el contenido, gestionando de forma integral procesos de diseño gráfico, fotografía, vídeo y web para diversos sectores.\n\nSu trabajo se desarrolla en torno al cine independiente, las narrativas queer y la representación de las identidades trans y no binarias. Es una de las impulsoras del Festival Euforia, dedicado al cine trans y no binario, y autora del documental Un cuerpo para muchas yo, en el que explora la transición y la relación con el propio cuerpo a través de imágenes de archivo personal.\n\nEn 2026 presenta ELLES, su primer largometraje de ficción, una propuesta de carácter coral que combina realismo mágico, humor y cotidianidad para explorar la amistad y la construcción de comunidades.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/natalia-gonzalez-martin.jpeg",
+        "pageUrl": "https://musocasturies.org/personas/natalia-gonzalez-martin/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/natalia-gonzalez/",
+        "https://musocasturies.org/personas/natalia-gonzalez-martin/"
+      ],
+      "sourceParticipant": "Natalia González"
+    },
+    {
+      "record": {
+        "id": "olga-muniz",
+        "name": "Olga Muñiz",
+        "identityPending": false,
+        "role": "Presidenta de Mujeres Ecofeministas Petra Kelly de Asturies",
+        "bio": "Olga Muñiz Rimada es presidenta de la Asociación de Mujeres Ecofeministas Petra Kelly de Asturies, entidad constituida en 2018 para difundir el pensamiento ecofeminista y pacifista en Asturias. Desde el colectivo impulsa charlas, presentaciones culturales y encuentros de formación, como la I Escuela Ecofeminista Petra Kelly celebrada en Gijón en octubre de 2026.",
+        "imageUrl": "https://verdesequoasturies.org/wp-content/uploads/2022/01/OLGA-MUNIZ-RIMADA_FOTO_opt.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/militar-con-amor-y-rabia-ecofeminismo-artivismo-accion-intima-y-colectiva/"
+      ],
+      "sourceParticipant": "Olga Muñiz. Presidenta de Mujeres Ecofeministas Petra Kelly de Asturies."
+    },
+    {
+      "record": {
+        "id": "omar-pinto-prieto",
+        "name": "Omar Pinto Prieto",
+        "identityPending": false,
+        "role": "Realizador audiovisual y artista visual",
+        "bio": "Realizador audiovisual y artista visual leonés que lleva diez años combinando la coordinación de rodajes, equipos y procesos de producción con su labor como director.",
+        "imageUrl": "https://majordocs.org/wp-content/uploads/2026/11/Omar-Pinto_Pic1x1.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/"
+      ],
+      "sourceParticipant": "Omar Pinto Prieto. Realizador audiovisual y artista visual leonés que lleva diez años combinando la coordinación de rodajes, equipos y procesos de producción con su labor como director."
+    },
+    {
+      "record": {
+        "id": "pablo-casanueva",
+        "name": "Pablo Casanueva",
+        "identityPending": false,
+        "role": "Cineasta y artista visual asturiano",
+        "bio": "Ribadesella, Asturias, 1995. Cineasta y artista visual asturiano. Graduado en Comunicación Audiovisual por la Universidad de Burgos, con una estancia en la Universidad del País Vasco, su trabajo explora la memoria, la identidad cultural, el territorio y la política a través del cine, la fotografía y las artes visuales. Sus creaciones recurren a la memoria oral, los archivos familiares e históricos y el paisaje como herramientas de investigación y expresión. Entre sus obras destacan el largometraje Luna (2024), el cortometraje 8 filmes sobre la guerra (2022) y las exposiciones La imaxe, lo tapecío (2024) y Xente (2021). Su trabajo ha sido seleccionado en festivales como Punto de Vista, Clermont-Ferrand y el Festival Internacional de Cine de Gijón. En 2025 fue seleccionado para el programa X Films de Punto de Vista con el proyecto Gaulana.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2024/11/Pablo-Casanueva.jpg",
+        "pageUrl": "https://musocasturies.org/personas/pablo-casanueva/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/pablo-casanueva-2/",
+        "https://musocasturies.org/personas/pablo-casanueva/"
+      ],
+      "sourceParticipant": "Pablo Casanueva"
+    },
+    {
+      "record": {
+        "id": "paula-huelga",
+        "name": "Paula Huelga",
+        "identityPending": false,
+        "role": "Narradora y animadora a la lectura",
+        "bio": "Paula Huelga es narradora y animadora a la lectura y, aunque en estos momentos no ejerza, siempre se sentirá librera.\n\nSu labor como animadora a la lectura se desarrolla en distintos ámbitos y formatos. A través de los Bebécuentos y los talleres familiares, facilita los primeros acercamientos a la literatura. En las propuestas que combinan lectura y actividades plásticas, trabajo la imaginación en la infancia, la sensibilidad artística y la creatividad como puertas de entrada al universo literario.\n\nComo cuentista, cuentera o como mascota de la red de bibliotecas de Mieres, promueve la lectura desde la cercanía, el humor y el juego, creando experiencias que conectan con el placer de escuchar y contar historias.\n\nSu compromiso con la lectura se extiende también al ámbito social, como voluntaria en Proyecto Hombre. Este trabajo se entrelaza de forma natural con su militancia feminista, actualmente coordina un club de lectura feminista y participa en otro, ambos centrados en autoras que amplían miradas, cuestionan narrativas y ponen en valor la voz de las mujeres en la literatura.\n\nCon ese mismo propósito nació Liter.fartura, su programa en Radio Ujo, un podcast literario desde el que\n\ncomparte experiencias lectoras. Además, participa habitualmente en un programa literario de la radio autonómica.\n\nAcompaña a autoras en la presentación de sus libros y es secretaria de la asociación cultural y memorialista mierense Amigos de Mieres.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2025/12/Paula-Huerga-web.jpg",
+        "pageUrl": "https://musocasturies.org/personas/paula-huelga/"
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sesion-i/",
+        "https://musocasturies.org/personas/paula-huelga/"
+      ],
+      "sourceParticipant": "Paula Huelga"
+    },
+    {
+      "record": {
+        "id": "raquel-g-tampeste",
+        "name": "Raquel G. Tampeste",
+        "identityPending": false,
+        "role": "Periodista y fotógrafa",
+        "bio": "Raquel G. Tampeste es periodista, fotógrafa y profesional del sector audiovisual afincada en Mieres (Asturias). Su trayectoria une la creación visual en fotografía y vídeo con la experiencia en gestión administrativa y la colaboración en proyectos sociales y culturales.",
+        "imageUrl": null,
+        "pageUrl": null
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "person-image-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/voces-que-vencen-al-miedo/"
+      ],
+      "sourceParticipant": "Raquel G. Tampeste"
+    },
+    {
+      "record": {
+        "id": "representante-de-otras-online",
+        "name": "Representante de OTRAS",
+        "identityPending": true,
+        "role": null,
+        "bio": "(online)",
+        "imageUrl": null,
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "person-image-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/de-cuerpos-derechos-y-resistencias/"
+      ],
+      "sourceParticipant": "Representante de OTRAS (online)."
+    },
+    {
+      "record": {
+        "id": "representantes-de-sofitu-a-las-6-de-la-suiza",
+        "name": "Representantes de Sofitu a Las 6 de la Suiza",
+        "identityPending": true,
+        "role": null,
+        "bio": null,
+        "imageUrl": null,
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "person-bio-missing",
+        "person-image-missing",
+        "person-role-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/"
+      ],
+      "sourceParticipant": "Representantes de Sofitu a Las 6 de la Suiza."
+    },
+    {
+      "record": {
+        "id": "rocio-alvarez-fernandez",
+        "name": "Rocío Álvarez Fernández",
+        "identityPending": false,
+        "role": "Codirectora de Mar de Niebla",
+        "bio": "Rocío Álvarez Fernández es trabajadora social y codirectora de la Fundación Mar de Niebla en Gijón, formada en la Escuela Universitaria de Trabajo Social de la ciudad y ligada durante años a los programas educativos y comunitarios de la entidad en la zona oeste. En enero de 2024 asumió la codirección junto a Eva Tirado, tomando el relevo de Héctor Colunga tras doce años al frente de la organización.",
+        "imageUrl": null,
+        "pageUrl": null
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "person-image-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/"
+      ],
+      "sourceParticipant": "Rocío Álvarez Fernández. Codirectora de Mar de Niebla."
+    },
+    {
+      "record": {
+        "id": "sara-combarros",
+        "name": "Sara Combarros",
+        "identityPending": false,
+        "role": "Integrante de AMA Asturies",
+        "bio": "Sara Combarros es psicóloga, orientadora educativa y activista feminista vinculada a Asturias y al entorno de Gijón y la Universidad de Oviedo. Desarrolla su labor profesional en el ámbito de la orientación educativa, desde el que ha participado en espacios institucionales como su comparecencia en mayo de 2026 ante una comisión informativa de la Junta General del Principado de Asturias en torno a la ley LGTBI autonómica.",
+        "imageUrl": "https://www.nortes.me/wp-content/uploads/2026/12/autor-sconbarros.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/de-cuerpos-derechos-y-resistencias/"
+      ],
+      "sourceParticipant": "Sara Combarros. Integrante de AMA Asturies."
+    },
+    {
+      "record": {
+        "id": "sofia-pontirolli",
+        "name": "Sofía Pontirolli",
+        "identityPending": false,
+        "role": "Directora",
+        "bio": null,
+        "imageUrl": null,
+        "pageUrl": null
+      },
+      "reviewStatus": "needs-review",
+      "issues": [
+        "person-bio-missing",
+        "person-image-missing"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/sofia-pontirolli/"
+      ],
+      "sourceParticipant": "Sofía Pontirolli"
+    },
+    {
+      "record": {
+        "id": "sonia-carbajal",
+        "name": "Sonia Carbajal",
+        "identityPending": false,
+        "role": "Especialista en comunicación y producción audiovisual",
+        "bio": "Sonia Carbajal es una especialista independiente en comunicación y producción audiovisual vinculada a Asturias, con trayectoria en publicidad, comunicación política y asociativa, docencia y proyectos documentales",
+        "imageUrl": "https://www.nortes.me/wp-content/uploads/2023/11/sonia_carbajal.jpg",
+        "pageUrl": null
+      },
+      "reviewStatus": "reviewed",
+      "issues": [
+        "image-hosted-externally"
+      ],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/"
+      ],
+      "sourceParticipant": "Sonia Carbajal. Especialista en comunicación y producción audiovisual."
+    },
+    {
+      "record": {
+        "id": "xisi-sofia-ye-chen",
+        "name": "Xisi Sofía Ye Chen",
+        "identityPending": false,
+        "role": "Cineasta y guionista española",
+        "bio": "Xisi Sofia Ye Chen. (Barcelona, 1994). Cineasta y guionista española, hija de inmigrantes chinos establecidos en Barcelona. Creció entre cuatro lenguas y culturas —qingtianés, mandarín, catalán y castellano—, una experiencia que ha marcado profundamente su mirada cinematográfica. Graduada en Humanidades por la Universitat Pompeu Fabra, con especialización en Filosofía, cursó el Máster en Documental de Creación de la misma universidad.\n\nSu trabajo explora la identidad, la memoria y el mestizaje cultural a través de narrativas personales. Tras dirigir el cortometraje Xiao Qiang, primer somni (2020), estrenó en 2026 su primer largometraje documental, La noche de la infancia ( From Dawn to Dawn ), un retrato íntimo de su hermano y de la comunidad china en España. La película obtuvo el Gran Premio del Jurado en Visions du Réel 2026.",
+        "imageUrl": "https://musocasturies.org/wp-content/uploads/2026/12/Xisi-Sofia-Ye-Chen.jpg",
+        "pageUrl": "https://musocasturies.org/personas/xisi-sofia-ye-chen/"
+      },
+      "reviewStatus": "reviewed",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/actividades/xisi-sofia-ye-chen/",
+        "https://musocasturies.org/personas/xisi-sofia-ye-chen/"
+      ],
+      "sourceParticipant": "Xisi Sofía Ye Chen"
+    }
+  ]
+}

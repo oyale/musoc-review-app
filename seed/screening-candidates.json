@@ -1,0 +1,1650 @@
+{
+  "schemaVersion": 1,
+  "sourceGeneratedAt": "2026-12-30T01:11:57Z",
+  "screenings": [
+    {
+      "record": {
+        "candidateId": "musoc27-001",
+        "date": "2027-01-15",
+        "time": "19:30",
+        "venueId": "casa-de-cultura-de-cangues-donis",
+        "venue": "Casa de cultura",
+        "locality": "Cangues d'Onís",
+        "title": null,
+        "filmIds": [
+          "seis-meses-en-el-edificio-rosa-con-azul"
+        ],
+        "activityIds": [
+          "inauguracion-3"
+        ],
+        "eventLabels": [
+          "Actividades MUSOC"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/inauguracion-3/",
+        "https://musocasturies.org/peliculas/seis-meses-en-el-edificio-rosa-con-azul/",
+        "https://musocasturies.org/sedes/casa-de-cultura-de-cangues-donis/"
+      ],
+      "sourceVenueLabel": "Casa de cultura",
+      "sourceLocality": "Cangues d'Onís",
+      "sourceText": [
+        "19:30",
+        "Actividad MUSOC",
+        "Inauguración",
+        "Película",
+        "Seis meses en el edificio rosa con azul",
+        "105 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Casa de cultura",
+        "Cangues d'Onís"
+      ],
+      "sourcePdfPages": [
+        2,
+        6,
+        33,
+        36
+      ],
+      "sourceOdsRow": 1,
+      "verificationNote": "Inauguración y película juntas. PDF pp. 6, 33 y 36 y ambas fichas respaldan 19:30. Hora ODS descartada en favor de web y PDF."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-002",
+        "date": "2027-01-16",
+        "time": "19:30",
+        "venueId": "casa-de-cultura-de-llanes",
+        "venue": "Casa Municipal de Cultura",
+        "locality": "Llanes",
+        "title": null,
+        "filmIds": [
+          "quienes-se-quedan"
+        ],
+        "activityIds": [
+          "sofia-pontirolli"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/quienes-se-quedan/",
+        "https://musocasturies.org/actividades/sofia-pontirolli/",
+        "https://musocasturies.org/sedes/casa-de-cultura-de-llanes/"
+      ],
+      "sourceVenueLabel": "Casa municipal de cultura",
+      "sourceLocality": "Llanes",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Quienes se quedan",
+        "45 min.",
+        "Encuentro con el público",
+        "Sofía Pontirolli",
+        "Entrada gratuita hasta completar aforo.",
+        "Casa municipal de cultura",
+        "Llanes"
+      ],
+      "sourcePdfPages": [
+        2,
+        12,
+        36
+      ],
+      "sourceOdsRow": 3,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-003",
+        "date": "2027-01-16",
+        "time": "19:30",
+        "venueId": "cmi-gijon-sur",
+        "venue": "CMI Xixón Sur",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "todo-es-carcel"
+        ],
+        "activityIds": [
+          "la-infancia-que-se-hizo-exilio"
+        ],
+        "eventLabels": [
+          "Actividad MUSOC"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/todo-es-carcel/",
+        "https://musocasturies.org/actividades/la-infancia-que-se-hizo-exilio/",
+        "https://musocasturies.org/sedes/cmi-gijon-sur/"
+      ],
+      "sourceVenueLabel": "CMI Gijón sur",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Todo es cárcel",
+        "109 min.",
+        "Actividad MUSOC",
+        "La infancia que se hizo exilio",
+        "Entrada gratuita hasta completar aforo.",
+        "CMI Gijón sur",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        17,
+        33,
+        36
+      ],
+      "sourceOdsRow": 2,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-004",
+        "date": "2027-01-17",
+        "time": "12:00",
+        "venueId": "la-llocura-llibreria-cafe",
+        "venue": "La Llocura Llibrería-Café",
+        "locality": "Mieres",
+        "title": null,
+        "filmIds": [
+          "los-andares"
+        ],
+        "activityIds": [
+          "sesion-i"
+        ],
+        "eventLabels": [
+          "La palabra filmada"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Catalan",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/sesion-i/",
+        "https://musocasturies.org/peliculas/los-andares/",
+        "https://musocasturies.org/sedes/la-llocura-llibreria-cafe/"
+      ],
+      "sourceVenueLabel": "La Llocura llibrería-café",
+      "sourceLocality": "Mieres",
+      "sourceText": [
+        "12:00",
+        "La palabra filmada",
+        "Sesión I",
+        "Película",
+        "Los andares",
+        "28 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "La Llocura llibrería-café",
+        "Mieres"
+      ],
+      "sourcePdfPages": [
+        2,
+        31
+      ],
+      "sourceOdsRow": 4,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-005",
+        "date": "2027-01-17",
+        "time": "20:00",
+        "venueId": "centro-niemeyer",
+        "venue": "Centro Niemeyer",
+        "locality": "Avilés",
+        "title": null,
+        "filmIds": [
+          "diario-de-una-camarera"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "paid",
+        "accessNotes": "Entrada: 3€",
+        "priceAmount": 3,
+        "priceCurrency": "EUR",
+        "durationMinutes": null,
+        "screeningLanguage": "Francés y Rumano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/diario-de-una-camarera/",
+        "https://musocasturies.org/sedes/centro-niemeyer/"
+      ],
+      "sourceVenueLabel": "Centro Niemeyer",
+      "sourceLocality": "Avilés",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "Diario de una camarera",
+        "94 min.",
+        "Entrada: 3€",
+        "Centro Niemeyer",
+        "Avilés"
+      ],
+      "sourcePdfPages": [
+        2,
+        9,
+        36
+      ],
+      "sourceOdsRow": 5,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-006",
+        "date": "2027-01-18",
+        "time": "19:00",
+        "venueId": "escuela-de-comercio",
+        "venue": "Escuela de Comercio",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "mala-reputacion"
+        ],
+        "activityIds": [
+          "de-cuerpos-derechos-y-resistencias"
+        ],
+        "eventLabels": [
+          "Diálogos visibles"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/mala-reputacion/",
+        "https://musocasturies.org/actividades/de-cuerpos-derechos-y-resistencias/",
+        "https://musocasturies.org/sedes/escuela-de-comercio/"
+      ],
+      "sourceVenueLabel": "Escuela de comercio",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:00",
+        "Película",
+        "Mala reputación",
+        "78 min.",
+        "Diálogos visibles",
+        "De cuerpos, derechos y resistencias",
+        "Entrada gratuita hasta completar aforo.",
+        "Escuela de comercio",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        19,
+        29,
+        36
+      ],
+      "sourceOdsRow": 6,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-007",
+        "date": "2027-01-18",
+        "time": "20:00",
+        "venueId": "teatro-filarmonica",
+        "venue": "Teatro Filarmónica",
+        "locality": "Uviéu",
+        "title": null,
+        "filmIds": [
+          "prosecution"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Alemán",
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/prosecution/",
+        "https://musocasturies.org/sedes/teatro-filarmonica/"
+      ],
+      "sourceVenueLabel": "Teatro Filarmónica",
+      "sourceLocality": "Uviéu",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "Prosecution",
+        "113 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Teatro Filarmónica",
+        "Uviéu"
+      ],
+      "sourcePdfPages": [
+        2,
+        19,
+        36
+      ],
+      "sourceOdsRow": 7,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-008",
+        "date": "2027-01-19",
+        "time": "19:00",
+        "venueId": "escuela-de-comercio",
+        "venue": "Escuela de Comercio",
+        "locality": "Xixón",
+        "title": "MUSOC en corto. Sesión I",
+        "filmIds": [
+          "kiboko",
+          "a-sparrows-song",
+          "awake",
+          "esto-esta-frio"
+        ],
+        "activityIds": [
+          "musoc-en-corto-sesion-i-2"
+        ],
+        "eventLabels": [
+          "Cortometrajes Premio Chema Castiello"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": null,
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-i-2/",
+        "https://musocasturies.org/sedes/escuela-de-comercio/"
+      ],
+      "sourceVenueLabel": "Escuela de comercio",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:00",
+        "Cortometrajes, Premio Chema Castiello",
+        "MUSOC en corto. Sesión I",
+        "Entrada gratuita hasta completar aforo.",
+        "Escuela de comercio",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        22,
+        23,
+        36
+      ],
+      "sourceOdsRow": 8,
+      "verificationNote": "PDF pp. 22–23 y ficha enumeran cuatro obras. La web distingue tres finalistas y Kiboko fuera de concurso."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-009",
+        "date": "2027-01-19",
+        "time": "19:30",
+        "venueId": "teatro-auditorio-siero",
+        "venue": "Teatro Auditorio",
+        "locality": "La Pola Siero",
+        "title": null,
+        "filmIds": [
+          "i-plant-my-hand-in-the-garden"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Persa, serbio, alemán e inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/i-plant-my-hand-in-the-garden/",
+        "https://musocasturies.org/sedes/teatro-auditorio-siero/"
+      ],
+      "sourceVenueLabel": "Teatro Auditorio",
+      "sourceLocality": "Pola Siero",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "I plant my hand in the garden",
+        "83 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Teatro Auditorio",
+        "Pola Siero"
+      ],
+      "sourcePdfPages": [
+        2,
+        7,
+        36
+      ],
+      "sourceOdsRow": 9,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-010",
+        "date": "2027-01-20",
+        "time": "19:00",
+        "venueId": "plato-de-laboral-centro-de-arte",
+        "venue": "Plató de LABoral Centro de Arte",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "with-love-and-rage"
+        ],
+        "activityIds": [
+          "militar-con-amor-y-rabia-ecofeminismo-artivismo-accion-intima-y-colectiva"
+        ],
+        "eventLabels": [
+          "Diálogos visibles"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/with-love-and-rage/",
+        "https://musocasturies.org/actividades/militar-con-amor-y-rabia-ecofeminismo-artivismo-accion-intima-y-colectiva/",
+        "https://musocasturies.org/sedes/plato-de-laboral-centro-de-arte/"
+      ],
+      "sourceVenueLabel": "Plató de LABoral Centro de Arte",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:00",
+        "Película",
+        "With love and rage",
+        "43 min.",
+        "Diálogos visibles",
+        "Militar con amor y rabia: ecofeminismo, artivismo, acción íntima y colectiva",
+        "Entrada gratuita hasta completar aforo.",
+        "Plató de LABoral Centro de Arte",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        14,
+        30,
+        36
+      ],
+      "sourceOdsRow": 10,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-011",
+        "date": "2027-01-20",
+        "time": "19:30",
+        "venueId": "centro-polivalente-integrado-de-lugones",
+        "venue": "CPI Llugones",
+        "locality": "Llugones",
+        "title": null,
+        "filmIds": [
+          "tangles"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/tangles/",
+        "https://musocasturies.org/sedes/centro-polivalente-integrado-de-lugones/"
+      ],
+      "sourceVenueLabel": "Centro polivalente integrado",
+      "sourceLocality": "Lugones",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Tangles",
+        "101 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Centro polivalente integrado",
+        "Lugones"
+      ],
+      "sourcePdfPages": [
+        2,
+        8,
+        36
+      ],
+      "sourceOdsRow": 11,
+      "verificationNote": "Llugones, concejo de Siero."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-012",
+        "date": "2027-01-20",
+        "time": "20:00",
+        "venueId": "casa-de-cultura-teodoro-cuesta",
+        "venue": "Casa de cultura Teodoro Cuesta",
+        "locality": "Mieres",
+        "title": null,
+        "filmIds": [
+          "kabul-between-prayers"
+        ],
+        "activityIds": [
+          "voces-que-vencen-al-miedo"
+        ],
+        "eventLabels": [
+          "Actividad MUSOC"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Darí, pastún y persa",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/kabul-between-prayers/",
+        "https://musocasturies.org/actividades/voces-que-vencen-al-miedo/",
+        "https://musocasturies.org/sedes/casa-de-cultura-teodoro-cuesta/"
+      ],
+      "sourceVenueLabel": "Casa de cultura Teodoro Cuesta",
+      "sourceLocality": "Mieres",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "Kabul between prayers",
+        "102 min.",
+        "Actividad MUSOC",
+        "Voces que vencen al miedo",
+        "Entrada gratuita hasta completar aforo.",
+        "Casa de cultura Teodoro Cuesta",
+        "Mieres"
+      ],
+      "sourcePdfPages": [
+        2,
+        20,
+        33,
+        36
+      ],
+      "sourceOdsRow": 12,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-013",
+        "date": "2027-01-21",
+        "time": "20:00",
+        "venueId": "nuevo-teatro",
+        "venue": "Teatro José León Delestal",
+        "locality": "La Felguera",
+        "title": null,
+        "filmIds": [
+          "dua"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Albanés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/dua/",
+        "https://musocasturies.org/sedes/nuevo-teatro/"
+      ],
+      "sourceVenueLabel": "Teatro José León Delestal",
+      "sourceLocality": "La Felguera",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "DUA",
+        "99 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Teatro José León Delestal",
+        "La Felguera"
+      ],
+      "sourcePdfPages": [
+        2,
+        10,
+        36
+      ],
+      "sourceOdsRow": 14,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-014",
+        "date": "2027-01-21",
+        "time": "20:00",
+        "venueId": "el-cafe-de-macondo",
+        "venue": "El Café de Macondo",
+        "locality": "Xixón",
+        "title": "Relatos contra la criminalización de la protesta",
+        "filmIds": [
+          "a-riano-vivo"
+        ],
+        "activityIds": [
+          "relatos-contra-la-criminalizacion-de-la-protesta"
+        ],
+        "eventLabels": [
+          "Pensamiento crítico"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": null,
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/relatos-contra-la-criminalizacion-de-la-protesta/",
+        "https://musocasturies.org/sedes/el-cafe-de-macondo/"
+      ],
+      "sourceVenueLabel": "El Café de Macondo",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "20:00",
+        "Pensamiento crítico",
+        "Relatos contra la criminalización de la protesta",
+        "Entrada gratuita hasta completar aforo.",
+        "El Café de Macondo",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        34
+      ],
+      "sourceOdsRow": 13,
+      "verificationNote": "La ficha de Pensamiento crítico y PDF p. 34 anuncian A Riaño vivo. Minutaje sin confirmar."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-015",
+        "date": "2027-01-22",
+        "time": "18:30",
+        "venueId": "ateneo-obrero-de-villaviciosa",
+        "venue": "Ateneo Obrero (Villaviciosa)",
+        "locality": "Villaviciosa",
+        "title": "MUSOC en corto. Sesión II",
+        "filmIds": [
+          "no-hay-camino",
+          "tmwyh",
+          "visite-en-terre-irradiee",
+          "te-dejo-el-mar"
+        ],
+        "activityIds": [
+          "musoc-en-corto-sesion-ii-2",
+          "luciana-espinoza-y-alfredo-andreu"
+        ],
+        "eventLabels": [
+          "Cortometrajes",
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": null,
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-ii-2/",
+        "https://musocasturies.org/actividades/luciana-espinoza-y-alfredo-andreu/",
+        "https://musocasturies.org/sedes/ateneo-obrero-de-villaviciosa/"
+      ],
+      "sourceVenueLabel": "Ateneo obrero",
+      "sourceLocality": "Villaviciosa",
+      "sourceText": [
+        "18:30",
+        "Cortometrajes",
+        "MUSOC en corto. Sesión II",
+        "Encuentro con el público",
+        "Luciana Espinoza y Alfredo Andreu",
+        "Entrada gratuita hasta completar aforo.",
+        "Ateneo obrero",
+        "Villaviciosa"
+      ],
+      "sourcePdfPages": [
+        2,
+        24,
+        37
+      ],
+      "sourceOdsRow": 15,
+      "verificationNote": "El encuentro y los cuatro cortos comparten convocatoria."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-016",
+        "date": "2027-01-22",
+        "time": "19:30",
+        "venueId": "casa-de-cultura-de-cangues-donis",
+        "venue": "Casa de cultura",
+        "locality": "Cangues d'Onís",
+        "title": null,
+        "filmIds": [
+          "gaulana"
+        ],
+        "activityIds": [
+          "pablo-casanueva-2"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/gaulana/",
+        "https://musocasturies.org/actividades/pablo-casanueva-2/",
+        "https://musocasturies.org/sedes/casa-de-cultura-de-cangues-donis/"
+      ],
+      "sourceVenueLabel": "Casa de cultura",
+      "sourceLocality": "Cangues d'Onís",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Gaulana",
+        "61 min.",
+        "Encuentro con el público",
+        "Pablo Casanueva",
+        "Entrada gratuita hasta completar aforo.",
+        "Casa de cultura",
+        "Cangues d'Onís"
+      ],
+      "sourcePdfPages": [
+        2,
+        10,
+        36
+      ],
+      "sourceOdsRow": 16,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-017",
+        "date": "2027-01-22",
+        "time": "19:30",
+        "venueId": "cine-felgueroso",
+        "venue": "Cine Felgueroso",
+        "locality": "Sama",
+        "title": null,
+        "filmIds": [
+          "wolobougou"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Francés y Bambara",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/wolobougou/",
+        "https://musocasturies.org/sedes/cine-felgueroso/"
+      ],
+      "sourceVenueLabel": "Cine Felgueroso",
+      "sourceLocality": "Sama",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Wolobougou",
+        "66 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Cine Felgueroso",
+        "Sama"
+      ],
+      "sourcePdfPages": [
+        2,
+        12,
+        36
+      ],
+      "sourceOdsRow": 17,
+      "verificationNote": "Sama es el núcleo del concejo de Llangréu."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-018",
+        "date": "2027-01-23",
+        "time": "19:30",
+        "venueId": "casa-de-cultura-de-llanes",
+        "venue": "Casa Municipal de Cultura",
+        "locality": "Llanes",
+        "title": null,
+        "filmIds": [
+          "siemprevivas"
+        ],
+        "activityIds": [
+          "mar-lopez-zapata"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/siemprevivas/",
+        "https://musocasturies.org/actividades/mar-lopez-zapata/",
+        "https://musocasturies.org/sedes/casa-de-cultura-de-llanes/"
+      ],
+      "sourceVenueLabel": "Casa municipal de cultura",
+      "sourceLocality": "Llanes",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Siemprevivas",
+        "75 min.",
+        "Encuentro con el público",
+        "Mar López Zapata",
+        "Entrada gratuita hasta completar aforo.",
+        "Casa municipal de cultura",
+        "Llanes"
+      ],
+      "sourcePdfPages": [
+        2,
+        15,
+        37
+      ],
+      "sourceOdsRow": 19,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-019",
+        "date": "2027-01-23",
+        "time": "19:30",
+        "venueId": "cmi-gijon-sur",
+        "venue": "CMI Xixón Sur",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "salen-las-lobas"
+        ],
+        "activityIds": [
+          "sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso"
+        ],
+        "eventLabels": [
+          "Diálogos visibles"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/salen-las-lobas/",
+        "https://musocasturies.org/actividades/sin-miedo-y-sin-etiquetas-porque-no-somos-lo-que-nos-paso/",
+        "https://musocasturies.org/sedes/cmi-gijon-sur/"
+      ],
+      "sourceVenueLabel": "CMI Gijón sur",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Salen las lobas",
+        "85 min.",
+        "Diálogos visibles",
+        "Sin miedo y sin etiquetas… porque no somos lo que nos pasó",
+        "Entrada gratuita hasta completar aforo.",
+        "CMI Gijón sur",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        15,
+        30,
+        37
+      ],
+      "sourceOdsRow": 18,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-020",
+        "date": "2027-01-24",
+        "time": "12:00",
+        "venueId": "cpi-casino-de-lieres",
+        "venue": "CPI Casino de Lieres",
+        "locality": "Lieres",
+        "title": "MUSOC en corto. Sesión infantil",
+        "filmIds": [
+          "la-nina-con-los-ojos-ocupados",
+          "los-carpinchos",
+          "prout",
+          "into-the-forest"
+        ],
+        "activityIds": [
+          "musoc-en-corto-sesion-infantil"
+        ],
+        "eventLabels": [
+          "Cortometrajes"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": null,
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-infantil/",
+        "https://musocasturies.org/sedes/cpi-casino-de-lieres/"
+      ],
+      "sourceVenueLabel": "CPI Casino de Lieres",
+      "sourceLocality": "Pola Siero",
+      "sourceText": [
+        "12:00",
+        "Cortometrajes",
+        "MUSOC en corto. Sesión infantil",
+        "Entrada gratuita hasta completar aforo.",
+        "CPI Casino de Lieres",
+        "Pola Siero"
+      ],
+      "sourcePdfPages": [
+        2,
+        26,
+        37
+      ],
+      "sourceOdsRow": 20,
+      "verificationNote": "Casino de Lieres, Siero (PDF p. 26 y dirección verificada). Se descarta la localidad del filtro web. Into the forest: web 9 min, PDF 109."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-021",
+        "date": "2027-01-24",
+        "time": "12:00",
+        "venueId": "la-revoltosa",
+        "venue": "La Revoltosa",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "los-carpinchos"
+        ],
+        "activityIds": [
+          "sesion-ii"
+        ],
+        "eventLabels": [
+          "La palabra filmada"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Sin diálogos",
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/sesion-ii/",
+        "https://musocasturies.org/peliculas/los-carpinchos/",
+        "https://musocasturies.org/sedes/la-revoltosa/"
+      ],
+      "sourceVenueLabel": "La Revoltosa",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "12:00",
+        "La palabra filmada",
+        "Sesión II",
+        "Película",
+        "Los carpinchos",
+        "11 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "La Revoltosa",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        32
+      ],
+      "sourceOdsRow": 21,
+      "verificationNote": "Segunda proyección de Los carpinchos, independiente de Lieres."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-022",
+        "date": "2027-01-24",
+        "time": "20:00",
+        "venueId": "centro-niemeyer",
+        "venue": "Centro Niemeyer",
+        "locality": "Avilés",
+        "title": null,
+        "filmIds": [
+          "lejos-de-los-arboles"
+        ],
+        "activityIds": [
+          "meritxell-colell"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "paid",
+        "accessNotes": "Entrada: 3€",
+        "priceAmount": 3,
+        "priceCurrency": "EUR",
+        "durationMinutes": null,
+        "screeningLanguage": "Castellano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/lejos-de-los-arboles/",
+        "https://musocasturies.org/actividades/meritxell-colell/",
+        "https://musocasturies.org/sedes/centro-niemeyer/"
+      ],
+      "sourceVenueLabel": "Centro Niemeyer",
+      "sourceLocality": "Avilés",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "Lejos de los árboles",
+        "120 min.",
+        "Encuentro con el público",
+        "Meritxell Colell",
+        "Entrada: 3€",
+        "Centro Niemeyer",
+        "Avilés"
+      ],
+      "sourcePdfPages": [
+        2,
+        17,
+        37
+      ],
+      "sourceOdsRow": 22,
+      "verificationNote": "Duración de la obra: web 120 min, PDF 121. El PDF añade catalán y quechua."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-023",
+        "date": "2027-01-25",
+        "time": "19:00",
+        "venueId": "escuela-de-comercio",
+        "venue": "Escuela de Comercio",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "ensayos-para-una-revolucion"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Farsi",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/ensayos-para-una-revolucion/",
+        "https://musocasturies.org/sedes/escuela-de-comercio/"
+      ],
+      "sourceVenueLabel": "Escuela de comercio",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:00",
+        "Película",
+        "Ensayos para una revolución",
+        "95 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Escuela de comercio",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        18,
+        37
+      ],
+      "sourceOdsRow": 23,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-024",
+        "date": "2027-01-25",
+        "time": "20:00",
+        "venueId": "teatro-filarmonica",
+        "venue": "Teatro Filarmónica",
+        "locality": "Uviéu",
+        "title": null,
+        "filmIds": [
+          "marie-madeleine"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Criollo Haitiano",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/marie-madeleine/",
+        "https://musocasturies.org/sedes/teatro-filarmonica/"
+      ],
+      "sourceVenueLabel": "Teatro Filarmónica",
+      "sourceLocality": "Uviéu",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "Marie Madeleine",
+        "104 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Teatro Filarmónica",
+        "Uviéu"
+      ],
+      "sourcePdfPages": [
+        2,
+        13,
+        37
+      ],
+      "sourceOdsRow": 24,
+      "verificationNote": "La ficha enlazada, fecha, teatro y 104 min identifican la obra del PDF pese a la variante del título."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-025",
+        "date": "2027-01-26",
+        "time": "19:00",
+        "venueId": "escuela-de-comercio",
+        "venue": "Escuela de Comercio",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "citizen-osama"
+        ],
+        "activityIds": [],
+        "eventLabels": [],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Palestino",
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/citizen-osama/",
+        "https://musocasturies.org/sedes/escuela-de-comercio/"
+      ],
+      "sourceVenueLabel": "Escuela de comercio",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:00",
+        "Película",
+        "Citizen Osama",
+        "68 min.",
+        "Entrada gratuita hasta completar aforo.",
+        "Escuela de comercio",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        20,
+        37
+      ],
+      "sourceOdsRow": 25,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-026",
+        "date": "2027-01-26",
+        "time": "19:30",
+        "venueId": "teatro-auditorio-siero",
+        "venue": "Teatro Auditorio",
+        "locality": "La Pola Siero",
+        "title": null,
+        "filmIds": [
+          "la-noche-de-la-infancia"
+        ],
+        "activityIds": [
+          "xisi-sofia-ye-chen"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Español y Chino",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/la-noche-de-la-infancia/",
+        "https://musocasturies.org/actividades/xisi-sofia-ye-chen/",
+        "https://musocasturies.org/sedes/teatro-auditorio-siero/"
+      ],
+      "sourceVenueLabel": "Teatro Auditorio",
+      "sourceLocality": "Pola Siero",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "La noche de la infancia",
+        "93 min.",
+        "Encuentro con el público",
+        "Xisi Sofía Ye Chen",
+        "Entrada gratuita hasta completar aforo.",
+        "Teatro Auditorio",
+        "Pola Siero"
+      ],
+      "sourcePdfPages": [
+        2,
+        11,
+        37
+      ],
+      "sourceOdsRow": 26,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-027",
+        "date": "2027-01-27",
+        "time": "19:30",
+        "venueId": "cmi-el-llano",
+        "venue": "CMI El Llano",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "elles"
+        ],
+        "activityIds": [
+          "natalia-gonzalez"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Español",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/elles/",
+        "https://musocasturies.org/actividades/natalia-gonzalez/",
+        "https://musocasturies.org/sedes/cmi-el-llano/"
+      ],
+      "sourceVenueLabel": "CMI el Llano",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:30",
+        "Película",
+        "Elles",
+        "72 min.",
+        "Encuentro con el público",
+        "Natalia González",
+        "Entrada gratuita hasta completar aforo.",
+        "CMI el Llano",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        8,
+        37
+      ],
+      "sourceOdsRow": 27,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-028",
+        "date": "2027-01-27",
+        "time": "20:00",
+        "venueId": "casa-de-cultura-teodoro-cuesta",
+        "venue": "Casa de cultura Teodoro Cuesta",
+        "locality": "Mieres",
+        "title": null,
+        "filmIds": [
+          "la-buena-hija"
+        ],
+        "activityIds": [
+          "julia-de-paz-solvas"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Español y catalán",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/la-buena-hija/",
+        "https://musocasturies.org/actividades/julia-de-paz-solvas/",
+        "https://musocasturies.org/sedes/casa-de-cultura-teodoro-cuesta/"
+      ],
+      "sourceVenueLabel": "Casa de cultura Teodoro Cuesta",
+      "sourceLocality": "Mieres",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "La buena hija",
+        "101 min.",
+        "Encuentro con el público",
+        "Júlia de Paz Solvas",
+        "Entrada gratuita hasta completar aforo.",
+        "Casa de cultura Teodoro Cuesta",
+        "Mieres"
+      ],
+      "sourcePdfPages": [
+        2,
+        16,
+        37
+      ],
+      "sourceOdsRow": 28,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-029",
+        "date": "2027-01-28",
+        "time": "20:00",
+        "venueId": "nuevo-teatro",
+        "venue": "Teatro José León Delestal",
+        "locality": "La Felguera",
+        "title": null,
+        "filmIds": [
+          "sombra-nomada"
+        ],
+        "activityIds": [
+          "nadhira-mohamed"
+        ],
+        "eventLabels": [
+          "Encuentro con el público"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": "Español y árabe",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/peliculas/sombra-nomada/",
+        "https://musocasturies.org/actividades/nadhira-mohamed/",
+        "https://musocasturies.org/sedes/nuevo-teatro/"
+      ],
+      "sourceVenueLabel": "Teatro José León Delestal",
+      "sourceLocality": "La Felguera",
+      "sourceText": [
+        "20:00",
+        "Película",
+        "Sombra nómada",
+        "82 min.",
+        "Encuentro con el público",
+        "Nadhira Mohamed",
+        "Entrada gratuita hasta completar aforo.",
+        "Teatro José León Delestal",
+        "La Felguera"
+      ],
+      "sourcePdfPages": [
+        2,
+        13,
+        37
+      ],
+      "sourceOdsRow": 30,
+      "verificationNote": null
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-030",
+        "date": "2027-01-28",
+        "time": "20:00",
+        "venueId": "toma-3",
+        "venue": "Toma 3",
+        "locality": "Xixón",
+        "title": "MUSOC en corto. Sesión III",
+        "filmIds": [
+          "where-is-samuel",
+          "cemento",
+          "porque-hoy-es-sabado",
+          "el-cuerpo-de-cristo"
+        ],
+        "activityIds": [
+          "musoc-en-corto-sesion-iii-2"
+        ],
+        "eventLabels": [
+          "Cortometrajes"
+        ],
+        "accessType": "free-capacity",
+        "accessNotes": "Entrada gratuita hasta completar aforo.",
+        "priceAmount": null,
+        "priceCurrency": null,
+        "durationMinutes": null,
+        "screeningLanguage": null,
+        "screeningVersion": null
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/musoc-en-corto-sesion-iii-2/",
+        "https://musocasturies.org/sedes/toma-3/"
+      ],
+      "sourceVenueLabel": "Toma 3",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "20:00",
+        "Cortometrajes",
+        "MUSOC en corto. Sesión III",
+        "Entrada gratuita hasta completar aforo.",
+        "Toma 3",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        25,
+        37
+      ],
+      "sourceOdsRow": 29,
+      "verificationNote": "PDF pp. 25 y 37 agrupa MUSOCeduca con la sesión III a las 20:00. Hora ODS descartada en favor de web y PDF."
+    },
+    {
+      "record": {
+        "candidateId": "musoc27-031",
+        "date": "2027-01-29",
+        "time": "19:30",
+        "venueId": "teatro-de-la-laboral",
+        "venue": "Teatro de la Laboral",
+        "locality": "Xixón",
+        "title": null,
+        "filmIds": [
+          "tender-loving-care"
+        ],
+        "activityIds": [
+          "clausura"
+        ],
+        "eventLabels": [
+          "Actividad MUSOC"
+        ],
+        "accessType": "paid",
+        "accessNotes": "Entrada: 3€",
+        "priceAmount": 3,
+        "priceCurrency": "EUR",
+        "durationMinutes": null,
+        "screeningLanguage": "Inglés",
+        "screeningVersion": "V.O.S.E."
+      },
+      "reviewStatus": "autoverified",
+      "issues": [],
+      "sourceUrls": [
+        "https://musocasturies.org/programa/",
+        "https://musocasturies.org/actividades/clausura/",
+        "https://musocasturies.org/peliculas/tender-loving-care/",
+        "https://musocasturies.org/sedes/teatro-de-la-laboral/"
+      ],
+      "sourceVenueLabel": "Teatro de la Laboral",
+      "sourceLocality": "Xixón",
+      "sourceText": [
+        "19:30",
+        "Actividad MUSOC",
+        "Clausura",
+        "Película",
+        "Tender loving care",
+        "107 min.",
+        "Entrada: 3€",
+        "Teatro de la Laboral",
+        "Xixón"
+      ],
+      "sourcePdfPages": [
+        2,
+        21,
+        33,
+        37
+      ],
+      "sourceOdsRow": 31,
+      "verificationNote": "Clausura y película juntas. PDF pp. 21, 33 y 37 respaldan 19:30. Hora ODS descartada en favor de web y PDF."
+    }
+  ]
+}

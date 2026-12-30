@@ -1,0 +1,463 @@
+{
+    "schemaVersion": 1,
+    "statuses": [
+        {
+            "id": "needs-review",
+            "label": "Necesita revisión"
+        },
+        {
+            "id": "autoverified",
+            "label": "Autoverificado"
+        },
+        {
+            "id": "reviewed",
+            "label": "Revisado"
+        }
+    ],
+    "issueExplanations": {
+        "poster-selection-needs-review": "No se ha identificado un único cartel oficial en la ficha web; hay que verificar o elegir cuál usar.",
+        "poster-missing": "Falta la URL del cartel o imagen de la película; hay que incorporar un cartel oficial cuando exista.",
+        "image-hosted-externally": "La imagen está alojada fuera de MUSOC y el navegador la carga desde otro sitio; hay que valorar sustituirla por una imagen oficial o asumir esa dependencia externa.",
+        "trailer-selection-needs-review": "No se ha identificado un único tráiler oficial en la ficha web; hay que verificar o elegir cuál usar.",
+        "film-without-individual-page": "La obra sólo aparece publicada dentro de una sesión colectiva, sin ficha individual; conviene revisar sus datos y multimedia.",
+        "runtime-not-found-in-program-pdf": "El PDF no permite confirmar la duración de esta obra.",
+        "runtime-differs-from-program-pdf": "La duración de la ficha web no coincide con la publicada en el programa PDF; hay que contrastar ambas fuentes.",
+        "source-text-needs-review": "El texto extraído contiene marcadores o fragmentos sospechosos que deben comprobarse en la página original.",
+        "missing-title": "Falta el título obligatorio de la película en la fuente.",
+        "missing-year": "Falta el año de producción obligatorio de la película.",
+        "missing-duration-minutes": "Falta la duración obligatoria de la película.",
+        "missing-synopsis": "Falta la sinopsis obligatoria de la película.",
+        "title-not-found-in-program-pdf": "El título no se ha encontrado en el programa PDF; hay que comprobar si aparece con otra forma o si falta.",
+        "description-contains-supporting-blocks-needs-review": "La descripción recuperada mezcla bloques de apoyo (biografías, materiales o texto adicional) con la descripción de la actividad; hay que separarlos.",
+        "participants-need-editorial-review": "Los participantes no se han podido extraer de forma inequívoca o faltan por revisar.",
+        "image-selection-needs-review": "Hay varias imágenes candidatas o ninguna clara; hay que elegir la imagen oficial.",
+        "missing-description": "La ficha no tiene descripción publicada o no se ha podido extraer.",
+        "missing-schedule-or-venue": "Faltan fecha, hora o sede en la ficha de la actividad.",
+        "missing-address": "La ficha de la sede no publica una dirección utilizable.",
+        "missing-locality": "La ficha de la sede no publica una localidad utilizable.",
+        "address-format-needs-review": "La dirección publicada tiene un formato irregular o ambiguo que debe revisarse.",
+        "locality-needs-review": "La localidad no se ha podido identificar con claridad en la dirección publicada.",
+        "locality-reconciliation-needs-review": "La localidad de la fuente requiere conciliación con la toponimia o la división administrativa canónica.",
+        "missing-name": "La ficha de la sede no publica un nombre utilizable.",
+        "source-page-404": "La ficha o enlace de origen devuelve un error 404; hay que localizar la URL vigente o conservar el dato sin ese enlace.",
+        "tmdb-entry-missing": "No se ha encontrado una ficha de TMDB para esta película; conviene verificarla o completar la URL manualmente.",
+        "imdb-entry-missing": "Falta el enlace o ficha de IMDb para esta película; se puede añadir cuando se identifique la obra.",
+        "person-image-missing": "No se ha identificado una foto asociada a la persona; hay que localizarla en una fuente oficial.",
+        "person-bio-missing": "Falta una descripción o biografía publicada de la persona.",
+        "person-role-missing": "No consta el cargo, oficio o papel de la persona en la fuente.",
+        "person-identity-needs-review": "La persona aparece con una denominación genérica o colectiva; hay que verificar su identidad o marcarla como persona por definir.",
+        "unknown-access": "Falta confirmar las condiciones de acceso del pase."
+    },
+    "entities": [
+        {
+            "id": "films",
+            "label": "Películas",
+            "singular": "Película",
+            "collectionKey": "films",
+            "icon": "film",
+            "fields": [
+                {
+                    "key": "id",
+                    "label": "ID",
+                    "type": "text",
+                    "readonly": true,
+                    "help": "Identificador estable; no se modifica desde la interfaz."
+                },
+                {
+                    "key": "title",
+                    "label": "Título",
+                    "type": "text",
+                    "required": true
+                },
+                {
+                    "key": "originalTitle",
+                    "label": "Título original",
+                    "type": "text",
+                    "nullable": true,
+                    "help": "Déjalo vacío si coincide con el título de exhibición."
+                },
+                {
+                    "key": "directors",
+                    "label": "Dirección",
+                    "type": "array",
+                    "help": "Un nombre por elemento."
+                },
+                {
+                    "key": "countries",
+                    "label": "Países",
+                    "type": "array"
+                },
+                {
+                    "key": "year",
+                    "label": "Año",
+                    "type": "integer"
+                },
+                {
+                    "key": "durationMinutes",
+                    "label": "Duración (min)",
+                    "type": "integer"
+                },
+                {
+                    "key": "sections",
+                    "label": "Secciones",
+                    "type": "array"
+                },
+                {
+                    "key": "synopsis",
+                    "label": "Sinopsis",
+                    "type": "textarea",
+                    "rows": 7
+                },
+                {
+                    "key": "originalLanguage",
+                    "label": "Idioma original",
+                    "type": "text",
+                    "nullable": true
+                },
+                {
+                    "key": "originalLanguageSource",
+                    "label": "Fuente del idioma original",
+                    "type": "text",
+                    "nullable": true
+                },
+                {
+                    "key": "screeningLanguage",
+                    "label": "Idioma de proyección",
+                    "type": "text",
+                    "nullable": true,
+                    "help": "Distinto del idioma original si hay doblaje o versión lingüística."
+                },
+                {
+                    "key": "screeningVersion",
+                    "label": "Versión de proyección",
+                    "type": "text",
+                    "nullable": true
+                },
+                {
+                    "key": "synopsisSource",
+                    "label": "Origen de la sinopsis",
+                    "type": "text",
+                    "nullable": true
+                },
+                {
+                    "key": "pageUrl",
+                    "label": "URL de la ficha",
+                    "type": "url"
+                },
+                {
+                    "key": "imageUrl",
+                    "label": "URL del cartel",
+                    "type": "url",
+                    "nullable": true
+                },
+                {
+                    "key": "trailerUrl",
+                    "label": "URL del tráiler",
+                    "type": "url",
+                    "nullable": true
+                },
+                {
+                    "key": "tmdbUrl",
+                    "label": "URL de TMDB",
+                    "type": "url",
+                    "nullable": true,
+                    "help": "Ficha de TMDB cuando la identidad de la obra esté aceptada; sirve para enriquecer metadatos en el futuro."
+                }
+            ],
+            "metaFields": []
+        },
+        {
+            "id": "activities",
+            "label": "Actividades",
+            "singular": "Actividad",
+            "collectionKey": "activities",
+            "icon": "calendar",
+            "fields": [
+                {
+                    "key": "id",
+                    "label": "ID",
+                    "type": "text",
+                    "readonly": true
+                },
+                {
+                    "key": "title",
+                    "label": "Título",
+                    "type": "text",
+                    "required": true
+                },
+                {
+                    "key": "category",
+                    "label": "Categoría",
+                    "type": "text",
+                    "suggestions": [
+                        "Diálogos visibles",
+                        "La palabra filmada",
+                        "Pensamiento crítico",
+                        "Encuentro con el público",
+                        "Encuentros con el público",
+                        "MUSOC en corto",
+                        "Cortometrajes",
+                        "Cortometrajes Premio Chema Castiello",
+                        "Actividad MUSOC",
+                        "Actividades MUSOC"
+                    ],
+                    "help": "Se conserva la categoría publicada; la sugerencia de normalización aparece como ayuda."
+                },
+                {
+                    "key": "description",
+                    "label": "Descripción",
+                    "type": "textarea",
+                    "rows": 8
+                },
+                {
+                    "key": "personIds",
+                    "label": "Personas participantes",
+                    "type": "relations",
+                    "relationEntity": "people",
+                    "help": "Selecciona las personas desde el catálogo de Personas; allí se editan foto, biografía, nombre y cargo."
+                },
+                {
+                    "key": "filmIds",
+                    "label": "Películas relacionadas",
+                    "type": "relations",
+                    "relationEntity": "films",
+                    "help": "Selecciona sólo relaciones con evidencia publicada."
+                },
+                {
+                    "key": "pageUrl",
+                    "label": "URL de la ficha",
+                    "type": "url"
+                },
+                {
+                    "key": "imageUrl",
+                    "label": "URL de la imagen",
+                    "type": "url",
+                    "nullable": true
+                }
+            ],
+            "metaFields": []
+        },
+        {
+            "id": "people",
+            "label": "Personas",
+            "singular": "Persona",
+            "collectionKey": "people",
+            "icon": "person",
+            "fields": [
+                {
+                    "key": "id",
+                    "label": "ID",
+                    "type": "text",
+                    "readonly": true,
+                    "help": "Identificador estable; no se modifica desde la interfaz."
+                },
+                {
+                    "key": "name",
+                    "label": "Nombre",
+                    "type": "text",
+                    "required": true
+                },
+                {
+                    "key": "identityPending",
+                    "label": "Persona por definir",
+                    "type": "boolean",
+                    "help": "Marca esta casilla cuando la persona sea un marcador provisional (representantes, asistencia online o denominación colectiva). Al revisarla se conservarán sus incidencias."
+                },
+                {
+                    "key": "role",
+                    "label": "Cargo / rol",
+                    "type": "text",
+                    "nullable": true,
+                    "help": "Cargo, oficio o papel publicado (por ejemplo, dirección, profesión o participación)."
+                },
+                {
+                    "key": "bio",
+                    "label": "Descripción / biografía",
+                    "type": "textarea",
+                    "rows": 8,
+                    "nullable": true,
+                    "help": "Biografía o descripción publicada; conserva el texto de la fuente."
+                },
+                {
+                    "key": "imageUrl",
+                    "label": "URL de la foto",
+                    "type": "url",
+                    "nullable": true
+                },
+                {
+                    "key": "pageUrl",
+                    "label": "URL de la ficha",
+                    "type": "url",
+                    "nullable": true,
+                    "help": "Ficha oficial de la persona, si existe; puede quedar nula."
+                }
+            ],
+            "metaFields": []
+        },
+        {
+            "id": "venues",
+            "label": "Sedes",
+            "singular": "Sede",
+            "collectionKey": "venues",
+            "icon": "pin",
+            "fields": [
+                {
+                    "key": "id",
+                    "label": "ID",
+                    "type": "text",
+                    "readonly": true
+                },
+                {
+                    "key": "name",
+                    "label": "Nombre",
+                    "type": "text",
+                    "required": true
+                },
+                {
+                    "key": "locality",
+                    "label": "Localidad",
+                    "type": "text",
+                    "required": true,
+                    "suggestions": [
+                        "Xixón",
+                        "Uviéu",
+                        "Llangréu",
+                        "La Felguera",
+                        "Llugones",
+                        "La Pola Siero",
+                        "Lieres",
+                        "Avilés",
+                        "Llanes",
+                        "Villaviciosa",
+                        "Cangues d'Onís",
+                        "Mieres"
+                    ],
+                    "help": "Usar siempre toponimia asturiana en el valor canónico."
+                },
+                {
+                    "key": "pageUrl",
+                    "label": "URL de la ficha",
+                    "type": "url"
+                }
+            ],
+            "metaFields": [
+                {
+                    "key": "verifiedAddress",
+                    "label": "Dirección verificada",
+                    "type": "text",
+                    "nullable": true,
+                    "help": "Dirección contrastada con una fuente oficial; conserva toponimia asturiana."
+                },
+                {
+                    "key": "municipality",
+                    "label": "Concejo",
+                    "type": "text",
+                    "nullable": true
+                },
+                {
+                    "key": "verificationNote",
+                    "label": "Nota de verificación",
+                    "type": "textarea",
+                    "rows": 3,
+                    "nullable": true
+                }
+            ]
+        },
+        {
+            "id": "screenings",
+            "label": "Pases",
+            "singular": "Pase",
+            "collectionKey": "screenings",
+            "idField": "candidateId",
+            "fields": [
+                {
+                    "key": "candidateId",
+                    "label": "ID del pase",
+                    "type": "text",
+                    "readonly": true
+                },
+                {
+                    "key": "title",
+                    "label": "Título de sesión colectiva",
+                    "type": "text",
+                    "nullable": true
+                },
+                {
+                    "key": "date",
+                    "label": "Fecha",
+                    "type": "date"
+                },
+                {
+                    "key": "time",
+                    "label": "Hora local",
+                    "type": "time"
+                },
+                {
+                    "key": "venueId",
+                    "label": "Sede",
+                    "type": "venue"
+                },
+                {
+                    "key": "locality",
+                    "label": "Localidad",
+                    "type": "text",
+                    "readonly": true
+                },
+                {
+                    "key": "filmIds",
+                    "label": "Películas",
+                    "type": "relations",
+                    "relationEntity": "films"
+                },
+                {
+                    "key": "activityIds",
+                    "label": "Actividades",
+                    "type": "relations",
+                    "relationEntity": "activities"
+                },
+                {
+                    "key": "eventLabels",
+                    "label": "Etiquetas",
+                    "type": "array"
+                },
+                {
+                    "key": "durationMinutes",
+                    "label": "Duración total confirmada (min)",
+                    "type": "integer",
+                    "nullable": true
+                },
+                {
+                    "key": "accessType",
+                    "label": "Acceso",
+                    "type": "access",
+                    "nullable": true
+                },
+                {
+                    "key": "priceAmount",
+                    "label": "Precio en euros",
+                    "type": "number",
+                    "nullable": true
+                },
+                {
+                    "key": "accessNotes",
+                    "label": "Condiciones de acceso",
+                    "type": "textarea",
+                    "nullable": true,
+                    "rows": 2
+                },
+                {
+                    "key": "screeningLanguage",
+                    "label": "Idioma de proyección",
+                    "type": "text",
+                    "nullable": true
+                },
+                {
+                    "key": "screeningVersion",
+                    "label": "Versión anunciada",
+                    "type": "text",
+                    "nullable": true
+                }
+            ]
+        }
+    ]
+}
