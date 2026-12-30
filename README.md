@@ -29,11 +29,21 @@ Abre <http://127.0.0.1:8765/>. El volumen `musoc-review-data` conserva la base
 de datos entre reinicios y reconstrucciones; sin volumen, cada contenedor nuevo
 se inicializa con las semillas.
 
-Para usar la búsqueda de películas en TMDB (opcional):
+Para usar la búsqueda de películas en TMDB (opcional), pasa un **TMDB API Read
+Access Token**; las peticiones usan autenticación Bearer en la cabecera
+`Authorization` y nunca se incluye en la URL:
 
 ```bash
 docker run --rm -p 8765:8765 -v musoc-review-data:/data \
-  -e TMDB_API_KEY=tu_clave musoc-review:local
+  -e TMDB_READ_ACCESS_TOKEN=tu_read_access_token musoc-review:local
+```
+
+Para proteger la interfaz y la API con HTTP Basic Auth (opcional; `/api/health`
+sigue siendo público):
+
+```bash
+docker run --rm -p 8765:8765 -v musoc-review-data:/data \
+  -e BASIC_AUTH=usuario:contraseña musoc-review:local
 ```
 
 O con Compose (si tu instalación incluye `docker compose`):
@@ -43,9 +53,30 @@ docker compose up -d --build
 docker compose logs -f review
 ```
 
-`docker-compose.yml` también lee `TMDB_API_KEY` del entorno o de un archivo
-`.env` junto al compose. La app funciona sin esa clave; solo la búsqueda TMDB
-responde `503` indicando que falta configurarla.
+`docker-compose.yml` también lee `BASIC_AUTH` y `TMDB_READ_ACCESS_TOKEN` del
+entorno o de un archivo `.env` junto al compose. La app funciona sin esas
+variables; sin token, la búsqueda TMDB responde `503` indicando que falta
+configurarlo.
+
+## Despliegue en Railway
+
+El `Dockerfile` del repositorio se puede desplegar directamente en Railway.
+Configura el servicio con:
+
+- **1 réplica**.
+- **Persistent Volume** montado en `/data` (allí se guarda `/data/review.db`).
+- Variables de entorno:
+  - `RAILWAY_RUN_UID=0` para que el volumen sea escribible por el usuario no
+    root de la imagen (`USER musoc`);
+  - `BASIC_AUTH=usuario:contraseña` (opcional);
+  - `TMDB_READ_ACCESS_TOKEN` (opcional; TMDB API Read Access Token, Bearer).
+- **Healthcheck Path**: `/api/health`.
+- **Serverless (App Sleeping)** activado.
+
+El servidor escucha en `0.0.0.0` y toma el puerto de la variable `PORT` que
+inyecta Railway (en local usa `8765` por defecto). El `HEALTHCHECK` de la
+imagen también respeta `PORT`. El apagado por `SIGTERM`/`SIGINT` es ordenado:
+espera a las peticiones activas, cierra SQLite y trunca el WAL.
 
 Comprobación rápida:
 
@@ -176,8 +207,8 @@ python3 -m unittest discover -s tests -v
 Opciones útiles del servidor:
 
 ```text
---host 127.0.0.1      interfaz de escucha (el contenedor usa 0.0.0.0)
---port 8765           puerto
+--host 0.0.0.0        interfaz de escucha (por defecto 0.0.0.0)
+--port 8765           puerto (por defecto toma la variable PORT o 8765)
 --db data/review.db   archivo SQLite
 --seed-dir seed       directorio de candidatos iniciales
 --pdf ...             PDF del programa servido en /sources/programa-web-MUSOC2027.pdf

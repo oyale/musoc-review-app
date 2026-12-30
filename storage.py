@@ -282,3 +282,15 @@ class ReviewStore:
         if aux:
             merged.update(aux)
         self.replace_collections(merged)
+
+    def checkpoint(self):
+        """Close transient connections and truncate the WAL when WAL mode is active."""
+        with self._lock, closing(self._connect()) as connection:
+            mode = connection.execute("PRAGMA journal_mode").fetchone()[0]
+            if str(mode).lower() == "wal":
+                connection.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+                connection.commit()
+
+    def close(self):
+        """Flush SQLite state before shutdown."""
+        self.checkpoint()

@@ -2,13 +2,18 @@
 from __future__ import annotations
 
 import argparse
+import base64
+import binascii
 import concurrent.futures
+import hmac
 import json
 import mimetypes
 import os
 import re
+import signal
 import sys
 import threading
+import traceback
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -48,6 +53,77 @@ MAX_IMPORT_BYTES = 64 * 1024 * 1024
 WRITE_LOCK = threading.Lock()
 TMDB_CREDITS_CACHE = {}
 TMDB_CREDITS_LOCK = threading.Lock()
+BASIC_AUTH_REALM = 'Basic realm="MUSOC Review"'
+TMDB_UPSTREAM_ERROR = "TMDB request failed"
+REDACTED = "[REDACTED]"
+
+
+def parse_basic_auth(raw):
+    """Return (username, password) or None when BASIC_AUTH is unset/empty."""
+    if raw is None or raw == "":
+        return None
+    if ":" not in raw:
+        raise ValueError("debe tener formato usuario:contraseña")
+    username, password = raw.split(":", 1)
+    if not username or not password:
+        raise ValueError("usuario y contraseña no pueden estar vacíos")
+    return username, password
+
+
+def redact_secrets(text, secrets=None):
+    """Remove secret values, HTTP auth headers and api_key parameters from text."""
+    if text is None:
+        return text
+    text = str(text)
+    if secrets is None:
+        values = []
+        for name in ("TMDB_READ_ACCESS_TOKEN", "BASIC_AUTH", "TMDB_API_KEY"):
+            value = os.environ.get(name, "")
+            if value:
+                values.append(value)
+                stripped = value.strip()
+                if stripped and stripped != value:
+                    values.append(stripped)
+        basic_auth = os.environ.get("BASIC_AUTH", "")
+        if basic_auth:
+            try:
+                username, password = parse_basic_auth(basic_auth)
+            except ValueError:
+                pass
+            else:
+                values.extend([username, password])
+        secrets = values
+    for secret in sorted(
+        {str(value) for value in secrets if value}, key=len, reverse=True
+    ):
+        text = text.replace(secret, REDACTED)
+    text = re.sub(
+        r"(?i)((?:Authorization\s*:\s*)?(?:Bearer|Basic)\s+)[^\s,;]+",
+        lambda match: match.group(1) + REDACTED,
+        text,
+    )
+    text = re.sub(
+        r"(?i)(api_key=)[^&\s'\"]+",
+        lambda match: match.group(1) + REDACTED,
+        text,
+    )
+    return text
+
+
+def safe_print(message, file=None):
+    print(redact_secrets(message), file=file or sys.stdout)
+
+
+def warn_legacy_tmdb_env():
+    legacy = os.environ.get("TMDB_API_KEY", "").strip()
+    current = os.environ.get("TMDB_READ_ACCESS_TOKEN", "").strip()
+    if legacy and not current:
+        safe_print(
+            "Aviso: TMDB_API_KEY está definido pero ya no se usa; "
+            "define TMDB_READ_ACCESS_TOKEN con el API Read Access Token "
+            "(autenticación Bearer).",
+            file=sys.stderr,
+        )
 
 
 def normalized_person_name(value):
@@ -115,14 +191,61 @@ class ReviewHandler(BaseHTTPRequestHandler):
     def schema(self):
         return self.server.schema
 
-    def send_json(self, status, payload):
-        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    def send_json(self, status, payload, headers=None):
+        body = redact_secrets(json.dumps(payload, ensure_ascii=False)).encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
+        for key, value in (headers or {}).items():
+            self.send_header(key, value)
         self.end_headers()
-        self.wfile.write(body)
+        if getattr(self, "command", "") != "HEAD":
+            self.wfile.write(body)
+
+    def _auth_valid(self, expected):
+        header = self.headers.get("Authorization", "")
+        if not isinstance(header, str):
+            return False
+        parts = header.strip().split(None, 1)
+        if len(parts) != 2 or parts[0].lower() != "basic":
+            return False
+        try:
+            decoded = base64.b64decode(parts[1].strip(), validate=True).decode("utf-8")
+        except (binascii.Error, ValueError, UnicodeDecodeError):
+            return False
+        if ":" not in decoded:
+            return False
+        username, password = decoded.split(":", 1)
+        expected_username, expected_password = expected
+        user_ok = hmac.compare_digest(
+            username.encode("utf-8"), expected_username.encode("utf-8")
+        )
+        password_ok = hmac.compare_digest(
+            password.encode("utf-8"), expected_password.encode("utf-8")
+        )
+        return bool(user_ok and password_ok)
+
+    def require_auth(self):
+        expected = getattr(self.server, "basic_auth", None)
+        if not expected:
+            return True
+        if self._auth_valid(expected):
+            return True
+        self.send_json(
+            401,
+            {"error": "Autenticación requerida"},
+            headers={"WWW-Authenticate": BASIC_AUTH_REALM},
+        )
+        return False
+
+    def health_payload(self):
+        return {
+            "ok": True,
+            "storage": "sqlite",
+            "dbPath": str(self.store.db_path),
+            "tmdb_configured": bool(os.environ.get("TMDB_READ_ACCESS_TOKEN", "").strip()),
+        }
 
     def send_download(self, body, filename, content_type):
         self.send_response(200)
@@ -192,11 +315,9 @@ class ReviewHandler(BaseHTTPRequestHandler):
         parsed = urlsplit(self.path)
         route = parsed.path
         if route == "/api/health":
-            self.send_json(200, {
-                "ok": True,
-                "storage": "sqlite",
-                "dbPath": str(self.store.db_path),
-            })
+            self.send_json(200, self.health_payload())
+            return
+        if not self.require_auth():
             return
         if route == "/api/data":
             self.handle_data()
@@ -232,7 +353,28 @@ class ReviewHandler(BaseHTTPRequestHandler):
             return
         self.send_error(404)
 
+    def do_HEAD(self):
+        route = urlsplit(self.path).path
+        if route == "/api/health":
+            self.send_json(200, self.health_payload())
+            return
+        if not self.require_auth():
+            return
+        self.send_error(501, "Unsupported method")
+
+    def _unsupported_method(self):
+        if not self.require_auth():
+            return
+        self.send_error(501, "Unsupported method")
+
+    def __getattr__(self, name):
+        if name.startswith("do_"):
+            return self._unsupported_method
+        raise AttributeError(name)
+
     def do_POST(self):
+        if not self.require_auth():
+            return
         parsed = urlsplit(self.path)
         if parsed.path == "/api/import":
             self.handle_import(parse_qs(parsed.query))
@@ -240,6 +382,8 @@ class ReviewHandler(BaseHTTPRequestHandler):
         self.send_error(404)
 
     def do_PUT(self):
+        if not self.require_auth():
+            return
         parsed = urlsplit(self.path)
         parts = [unquote(part) for part in parsed.path.strip("/").split("/")]
         if len(parts) != 4 or parts[0] != "api" or parts[1] != "entities":
@@ -341,27 +485,27 @@ class ReviewHandler(BaseHTTPRequestHandler):
         if not search_query:
             self.send_json(400, {"error": "Falta el parámetro q"})
             return
-        api_key = os.environ.get("TMDB_API_KEY", "").strip()
-        if not api_key:
+        token = os.environ.get("TMDB_READ_ACCESS_TOKEN", "").strip()
+        if not token:
             self.send_json(
                 503,
-                {"error": "Falta TMDB_API_KEY en el entorno del servidor. Cárgala, por ejemplo, con direnv desde .envrc y reinicia la aplicación."},
+                {"error": "Falta TMDB_READ_ACCESS_TOKEN en el entorno del servidor (TMDB API Read Access Token, autenticación Bearer)."},
             )
             return
         year_raw = (query.get("year") or [""])[0].strip()
         year = year_raw if re.fullmatch(r"\d{4}", year_raw) else ""
         requested_directors = [name.strip() for name in query.get("director", []) if name.strip()]
-        bearer = api_key.startswith("eyJ") or (len(api_key) > 50 and "." in api_key)
-        headers = {"Accept": "application/json", "User-Agent": "MUSOCReview/1.0"}
-        if bearer:
-            headers["Authorization"] = f"Bearer {api_key}"
+        headers = {
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/json",
+            "User-Agent": "MUSOCReview/1.0",
+        }
 
         def api_url(path, params=None):
             params = params or {}
-            url = f"https://api.themoviedb.org/3{path}?{urllib.parse.urlencode(params)}"
-            if not bearer:
-                separator = "&" if "?" in url else "?"
-                url += f"{separator}api_key={urllib.parse.quote(api_key, safe='')}"
+            url = f"https://api.themoviedb.org/3{path}"
+            if params:
+                url += f"?{urllib.parse.urlencode(params)}"
             return url
 
         def get_json(url):
@@ -403,19 +547,11 @@ class ReviewHandler(BaseHTTPRequestHandler):
             if year and not (payload.get("results") or []):
                 year_fallback = True
                 payload = get_json(api_url("/search/movie", base_params))
-        except urllib.error.HTTPError as error:
-            detail = ""
-            try:
-                detail = json.loads(error.read().decode("utf-8")).get("status_message", "")
-            except Exception:
-                pass
-            message = f"TMDB respondió {error.code}"
-            if detail:
-                message += f": {detail}"
-            self.send_json(502, {"error": message})
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, OSError, ValueError):
+            self.send_json(502, {"error": TMDB_UPSTREAM_ERROR})
             return
-        except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError) as error:
-            self.send_json(502, {"error": f"No se pudo consultar TMDB: {error}"})
+        except Exception:
+            self.send_json(502, {"error": TMDB_UPSTREAM_ERROR})
             return
         raw_results = (payload.get("results") or [])[:20]
         director_map = {}
@@ -586,7 +722,7 @@ class ReviewHandler(BaseHTTPRequestHandler):
         self.send_json(200, {"item": item})
 
     def log_message(self, fmt, *args):
-        print("%s - %s" % (self.address_string(), fmt % args))
+        safe_print("%s - %s" % (self.address_string(), fmt % args))
 
 
 def import_directory(store, directory):
@@ -607,21 +743,38 @@ def import_directory(store, directory):
     return {entity_type: len(store.get_entities()[entity_type]) for entity_type in ENTITY_ORDER}
 
 
-def parse_args():
+class ReviewHTTPServer(ThreadingHTTPServer):
+    daemon_threads = False
+    block_on_close = True
+
+    def handle_error(self, request, client_address):
+        safe_print(
+            f"Error atendiendo una petición: {traceback.format_exc().rstrip()}",
+            file=sys.stderr,
+        )
+
+
+def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--host", default="0.0.0.0")
+    parser.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8765")))
     parser.add_argument("--db", type=Path, default=DEFAULT_DB_PATH, help="Ruta del archivo SQLite")
     parser.add_argument("--seed-dir", type=Path, default=DEFAULT_SEED_DIR)
     parser.add_argument("--pdf", type=Path, default=DEFAULT_PDF_PATH)
     parser.add_argument("--import-dir", type=Path, help="Importar candidate JSON de un directorio tipo build/")
     parser.add_argument("--import-only", action="store_true", help="Salir tras importar --import-dir")
     parser.add_argument("--open", action="store_true", help="Abrir la aplicación en el navegador")
-    return parser.parse_args()
+    return parser.parse_args(argv)
 
 
 def main():
     args = parse_args()
+    try:
+        basic_auth = parse_basic_auth(os.environ.get("BASIC_AUTH", ""))
+    except ValueError as error:
+        safe_print(f"BASIC_AUTH no es válido: {error}", file=sys.stderr)
+        return 1
+    warn_legacy_tmdb_env()
     schema = load_json(SCHEMA_PATH)
     try:
         store = ReviewStore(
@@ -630,33 +783,70 @@ def main():
             id_fields=id_fields_from_schema(schema),
         )
     except (StorageError, ValueError, OSError) as error:
-        print(f"No se pudo inicializar la base de datos: {error}", file=sys.stderr)
-        sys.exit(1)
-    if args.import_dir:
-        try:
-            counts = import_directory(store, args.import_dir)
-        except (StorageError, ValueError, OSError) as error:
-            print(f"No se pudo importar el directorio: {error}", file=sys.stderr)
-            sys.exit(1)
-        print(f"Datos importados desde {args.import_dir.resolve()}: {counts}")
-        if args.import_only:
-            return
-    server = ThreadingHTTPServer((args.host, args.port), ReviewHandler)
-    server.store = store
-    server.schema = schema
-    server.pdf_path = args.pdf.resolve()
-    url = f"http://{args.host}:{args.port}/"
-    print(f"Revisión MUSOC 2027 en {url}")
-    print(f"Base de datos SQLite: {store.db_path}")
-    if args.open:
-        webbrowser.open(url)
+        safe_print(f"No se pudo inicializar la base de datos: {error}", file=sys.stderr)
+        return 1
+    server = None
     try:
-        server.serve_forever()
-    except KeyboardInterrupt:
-        print("\nServidor detenido")
+        if args.import_dir:
+            try:
+                counts = import_directory(store, args.import_dir)
+            except (StorageError, ValueError, OSError) as error:
+                safe_print(f"No se pudo importar el directorio: {error}", file=sys.stderr)
+                return 1
+            safe_print(f"Datos importados desde {args.import_dir.resolve()}: {counts}")
+            if args.import_only:
+                return 0
+        server = ReviewHTTPServer((args.host, args.port), ReviewHandler)
+        server.store = store
+        server.schema = schema
+        server.pdf_path = args.pdf.resolve()
+        server.basic_auth = basic_auth
+        url = f"http://{args.host}:{args.port}/"
+        safe_print(f"Revisión MUSOC 2027 en {url}")
+        safe_print(f"Base de datos SQLite: {store.db_path}")
+        if args.open:
+            webbrowser.open(url)
+
+        stop_event = threading.Event()
+        previous_handlers = {}
+
+        def request_stop(signum, frame):
+            stop_event.set()
+
+        for signal_name in ("SIGTERM", "SIGINT"):
+            signum = getattr(signal, signal_name, None)
+            if signum is None:
+                continue
+            try:
+                previous_handlers[signum] = signal.signal(signum, request_stop)
+            except (OSError, ValueError):
+                pass
+        worker = threading.Thread(
+            target=server.serve_forever,
+            kwargs={"poll_interval": 0.1},
+            name="musoc-http",
+            daemon=True,
+        )
+        worker.start()
+        try:
+            stop_event.wait()
+        except KeyboardInterrupt:
+            stop_event.set()
+        finally:
+            server.shutdown()
+            worker.join(timeout=5)
+            for signum, handler in previous_handlers.items():
+                try:
+                    signal.signal(signum, handler)
+                except (OSError, ValueError):
+                    pass
+        safe_print("\nServidor detenido")
+        return 0
     finally:
-        server.server_close()
+        if server is not None:
+            server.server_close()
+        store.close()
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
